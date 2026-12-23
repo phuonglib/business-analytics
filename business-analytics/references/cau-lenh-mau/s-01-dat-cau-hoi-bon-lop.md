@@ -1,8 +1,8 @@
-# Câu lệnh mẫu 1 — Đặt câu hỏi theo bốn lớp (bước S của SOAR)
+# Câu lệnh mẫu 1: Đặt câu hỏi theo bốn lớp (bước S của SOAR)
 
 **Dùng ở:** Chương 2, mục “Xác định câu hỏi trong kỷ nguyên trí tuệ nhân tạo tạo sinh”; dự án vận dụng Sáu Phố, mục “Dự án của riêng bạn”.
 
-**Mục đích:** nhờ AI thu hẹp một vấn đề kinh doanh qua bốn lớp câu hỏi — vấn đề kinh doanh, câu hỏi kinh doanh, câu hỏi phân tích, câu hỏi thống kê — trong một khuôn mà con người kiểm tra được từng ô. AI **không** phân tích dữ liệu và **không** đưa số liệu.
+**Mục đích:** nhờ AI thu hẹp một vấn đề kinh doanh qua bốn lớp câu hỏi (vấn đề kinh doanh, câu hỏi kinh doanh, câu hỏi phân tích, câu hỏi thống kê) trong một khuôn mà con người kiểm tra được từng ô. AI **không** phân tích dữ liệu và **không** đưa số liệu.
 
 ## Trước khi chạy
 

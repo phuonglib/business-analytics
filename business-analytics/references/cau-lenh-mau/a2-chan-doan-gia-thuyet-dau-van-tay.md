@@ -21,7 +21,7 @@ CÁC GIẢ THUYẾT TÔI ĐÃ NGHĨ RA: [ví dụ: mưa; nhu cầu giảm vì đ
 Hãy:
 1. Bổ sung tối đa 3 giả thuyết khác đáng xét mà tôi bỏ sót.
 2. Với MỖI giả thuyết, viết "dấu vân tay": nếu giả thuyết đúng thì trên dữ liệu
-   phải thấy điều gì, ở ca nào, ở cửa hàng nào, từ khi nào — và điều gì KHÔNG được
+   phải thấy điều gì, ở ca nào, ở cửa hàng nào, từ khi nào và điều gì KHÔNG được
    xảy ra.
 3. Đề xuất một phép so sánh có nhóm đối chứng để tách phần thay đổi riêng của CH03
    khỏi phần thay đổi chung của thị trường. Nói rõ nên chọn cửa hàng nào làm đối
@@ -34,7 +34,7 @@ Trình bày bước 2 thành bảng: Giả thuyết | Dấu vân tay dự kiến
 ## Kết quả kỳ vọng
 
 - Giả thuyết **mưa** dự báo ca Chiều và Tối chịu ảnh hưởng, ở mọi cửa hàng, từ mùa
-  mưa — không riêng ca Trưa của một cửa hàng.
+  mưa, không riêng ca Trưa của một cửa hàng.
 - Giả thuyết **nhu cầu giảm** dự báo số đơn *đặt* giảm, không chỉ số đơn *giao*.
 - Giả thuyết **thiếu người** dự báo: số nhân viên ca Trưa giảm đúng từ một ngày cụ
   thể, mức tải và thời gian pha tăng theo, tỷ lệ hủy tăng ở đúng ca đó.
@@ -46,5 +46,5 @@ Trình bày bước 2 thành bảng: Giả thuyết | Dấu vân tay dự kiến
   chỉ nhận **danh sách dấu vân tay**, rồi tự kiểm từng dấu bằng `02-chan-doan.py`
   hoặc sheet `ChanDoan`.
 - Kiểm tra xem dấu vân tay AI viết có loại trừ được nhau không. Nếu hai giả thuyết
-  có cùng dấu vân tay thì dữ liệu hiện có không phân biệt được chúng — ghi rõ điều
+  có cùng dấu vân tay thì dữ liệu hiện có không phân biệt được chúng. Ghi rõ điều
   đó trong báo cáo.

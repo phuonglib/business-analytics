@@ -22,7 +22,7 @@ GIỚI HẠN CẦN NÓI THẲNG: [ví dụ: dữ liệu không ghi khách tại 
 là ước tính dựa trên mô hình]
 
 Cấu trúc bắt buộc:
-1. Một câu khuyến nghị — câu đầu tiên, có động từ hành động.
+1. Một câu khuyến nghị đứng đầu, có động từ hành động.
 2. Ba lý do, mỗi lý do một con số.
 3. Một đoạn "Điều có thể sai" nêu giới hạn và cách theo dõi.
 4. Một dòng "Cần anh/chị quyết định" với hạn chót [ngày].

@@ -2,12 +2,12 @@
 name: business-analytics
 description: Trợ lý phân tích kinh doanh trọn vòng SOAR (xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo) theo giáo trình "Phân tích kinh doanh — Từ dữ liệu đến quyết định" (Nguyễn Ngọc Bình Phương) và học liệu đi kèm. Dùng khi người dùng muốn biến một nỗi lo của quản lý thành câu hỏi phân tích, chọn loại hình phân tích (mô tả, chẩn đoán, dự đoán, đề xuất, thích ứng), làm sạch hay khám phá một bộ dữ liệu, tìm nguyên nhân một biến động, dựng hoặc rà soát dashboard KPI (Excel, Power BI, Tableau, Looker Studio, Grafana), chọn biểu đồ, viết tóm tắt điều hành / báo cáo / slide, kể chuyện bằng dữ liệu, hoặc kiểm tra một báo cáo có nói mạnh hơn bằng chứng không. Also triggers on English: business analytics, KPI dashboard, root-cause analysis, data storytelling, executive summary, "so what" of the data.
 metadata:
-  version: "2.0.0"
+  version: "3.0.0"
   author: Nguyễn Ngọc Bình Phương
-  sources: "Giáo trình Phân tích kinh doanh (Ch.1–11) và học liệu đi kèm (câu lệnh mẫu, dự án Sáu Phố); tham khảo skill dashboard-builder (ECC) và data-storytelling (wshobson/agents)"
+  sources: "Giáo trình Phân tích kinh doanh (bản V5, Chương 1–11) và học liệu đi kèm (câu lệnh mẫu, dự án Sáu Phố); tham khảo skill dashboard-builder (ECC) và data-storytelling (wshobson/agents)"
 ---
 
-# Business Analytics — từ câu hỏi đến quyết định theo SOAR
+# Business Analytics: từ câu hỏi đến quyết định theo SOAR
 
 Skill dẫn một dự án phân tích đi trọn bốn bước SOAR: **S**pecify the question (xác định câu hỏi) → **O**btain the data (thu thập dữ liệu) → **A**nalyze (phân tích) → **R**eport (báo cáo). Trọng tâm nằm ở S và R, vì đây là hai chỗ quyết định một phân tích có dẫn tới hành động hay không. Ở O và A, skill dùng các câu lệnh mẫu của học liệu làm quy trình có phép kiểm.
 
@@ -24,7 +24,7 @@ Ba nguyên tắc không được phá:
 - "Vì sao chi nhánh X giảm?", "dự báo tuần tới", "nên xếp bao nhiêu người?" → Bước 3
 - "Dựng dashboard…", "viết tóm tắt điều hành / slide báo cáo quý" → Bước 4
 - "Rà giúp báo cáo này có kết luận quá tay không" → Bước 5
-- "Tôi cần làm một dự án phân tích / đề tài học phần" → Bước 1 → 6, kèm khung dự án
+- "Tôi cần làm một dự án phân tích / đồ án môn học" → Bước 1 → 6, kèm khung dự án
 
 Người dùng có thể vào ở bất kỳ bước nào. Khi họ vào giữa chừng, vẫn kiểm nhanh xem bước S đã có câu hỏi quyết định chưa. Nếu chưa, viết câu hỏi đó ra trước khi làm tiếp.
 
@@ -32,18 +32,18 @@ Người dùng có thể vào ở bất kỳ bước nào. Khi họ vào giữa 
 
 | Tệp | Đọc khi |
 |---|---|
-| `references/cau-hoi-va-loai-hinh.md` | Bước S: phễu 4 lớp, câu hỏi quyết định, đơn vị quan sát, 5 loại hình, mức kết luận |
+| `references/cau-hoi-va-loai-hinh.md` | Bước S: phễu 4 lớp, câu hỏi quyết định, phiếu thiết kế 11 dòng, đơn vị quan sát, 5 loại hình, câu dễ xếp nhầm, mức kết luận |
 | `references/quy-trinh-du-an.md` | Dự án nhiều chặng: phiếu chặng, sổ giả định, nhật ký AI, mốc nộp, bảy lỗi hay gặp, tiêu chí đánh giá |
 | `references/vi-du-sau-pho.md` | Cần một ví dụ mẫu đi trọn 5 chặng với số liệu thật (chuỗi cà phê giả định Sáu Phố) |
 | `references/chon-bieu-do.md` | Chọn biểu đồ hay bảng; 7 lỗi thiết kế; tinh giản; tiêu đề hành động |
 | `references/bang-dieu-khien.md` | Dựng/rà dashboard; KPI theo chức năng; mẫu đặc tả; ghi chú nền tảng |
 | `references/ke-chuyen-du-lieu.md` | Tóm tắt điều hành, báo cáo, slide, câu chuyện dữ liệu |
-| `references/kiem-tra-trung-thuc.md` | Trước khi giao bất kỳ báo cáo nào; khi rà báo cáo có sẵn |
+| `references/kiem-tra-trung-thuc.md` | Đọc giá trị p, khoảng tin cậy, tỷ lệ phần trăm; trước khi giao bất kỳ báo cáo nào; khi rà báo cáo có sẵn |
 | `references/cau-lenh-mau/` | 14 câu lệnh mẫu + mẫu nhật ký AI theo từng bước SOAR (xem `README.md` trong thư mục) |
 
 ## Quy trình
 
-### Bước 0 — Chốt sản phẩm cần giao
+### Bước 0: Chốt sản phẩm cần giao
 
 Ghi ra bốn điều trước khi làm. Nếu thiếu, hỏi người dùng tối đa 3 câu ngắn. Nếu họ muốn làm ngay, ghi giả định rồi tiếp tục.
 
@@ -54,7 +54,7 @@ Ghi ra bốn điều trước khi làm. Nếu thiếu, hỏi người dùng tố
 | Phục vụ quyết định nào? | "Duyệt lịch ca mới cho CH03 từ tuần 05/01" |
 | Dữ liệu và công cụ? | CSV/Excel/SQL; Excel, Power BI, Python, Grafana… |
 
-### Bước 1 (S) — Chốt câu hỏi
+### Bước 1 (S): Chốt câu hỏi
 
 Đọc `references/cau-hoi-va-loai-hinh.md`. Câu lệnh mẫu tương ứng: `s-01-dat-cau-hoi-bon-lop.md` và `s-02-phan-bien-cau-hoi.md`.
 
@@ -65,14 +65,16 @@ Ghi ra bốn điều trước khi làm. Nếu thiếu, hỏi người dùng tố
    - Thực thể nào?
    - Đơn vị quan sát có khớp cấp kết luận không?
    - Tử số, mẫu số, điều kiện loại trừ đã chốt chưa?
-   - Có đúng loại hình không? Câu "nếu… thì…" thiếu phương án và tiêu chí chọn là **dự đoán**, chưa phải đề xuất.
+   - Có đúng loại hình không? Dự đoán là ước lượng **điều chưa biết**, kể cả điều đã xảy ra mà chưa quan sát được (giao dịch này có gian lận không?). Câu "nếu… thì…" thiếu phương án và tiêu chí chọn là dự đoán, chưa phải đề xuất.
    - Hai kết quả khả dĩ có dẫn tới hai hành động khác nhau không?
    - Những rủi ro suy luận nào còn lại?
 5. **Không đưa giả thuyết của người hỏi vào câu hỏi.** "Vì sao doanh thu giảm?", không viết "đối thủ làm doanh thu giảm bao nhiêu?". Giả thuyết của người hỏi ghi riêng thành một trong vài giả thuyết cần kiểm.
 
+6. **Kiểm tra đạo đức ngay ở bước này.** Dữ liệu cần có xâm phạm quyền riêng tư không? Người liên quan đã đồng ý cho mục đích này chưa? Câu trả lời có thể bị dùng để gây hại cho ai?
+
 Đầu ra: lớp 1 + câu hỏi quyết định + bảng sáu cột + tự kiểm (số câu theo loại hình, số câu "đủ dữ liệu hiện có", mức khả thi Cao/TB/Thấp).
 
-### Bước 2 (O) — Hiểu và làm sạch dữ liệu
+### Bước 2 (O): Hiểu và làm sạch dữ liệu
 
 Câu lệnh mẫu: `o-01-kham-pha-du-lieu.md` và `o-02-ma-lam-sach-co-kiem-tra.md`.
 
@@ -80,31 +82,35 @@ Câu lệnh mẫu: `o-01-kham-pha-du-lieu.md` và `o-02-ma-lam-sach-co-kiem-tra.
 - Chỉ ra **cột dễ làm tính sai**:
   - cột bị kiểm duyệt (vd. khách bỏ về không để lại dòng nào, nên số bán thấp hơn nhu cầu thật);
   - cột đã là kết quả của cột khác (vd. đã giao = đặt − hủy);
-  - kỳ dài ngắn khác nhau (so theo *bình quân mỗi ngày mở cửa*, không so tổng).
+  - kỳ dài ngắn khác nhau (so theo *bình quân mỗi ngày mở cửa*, không so tổng);
+  - cột mã (số điện thoại, mã số thuế, mã đơn vị hành chính) phải đọc dạng văn bản, nếu không sẽ mất số 0 ở đầu;
+  - dữ liệu Việt Nam theo địa phương vắt qua ngày 01/7/2025: 63 tỉnh còn 34, không còn cấp quận, huyện. Quy về cùng địa giới bằng bảng đối chiếu đã kiểm rồi mới so, giữ lại cột địa chỉ gốc.
 - **Làm sạch chỉ theo quy tắc người dùng đặt.** Vấn đề nằm ngoài các quy tắc ấy thì liệt kê, không tự sửa, không tự điền giá trị thiếu.
+- Điền trung bình cho ô thiếu giữ được trung bình nhưng làm độ phân tán nhỏ đi. Nếu người dùng yêu cầu điền, ghi rõ điều này.
+- Nếu sắp khảo sát hoặc thử nghiệm, tính cỡ mẫu **trước** (xem `kiem-tra-trung-thuc.md`, mục 7).
 - In bảng **trước–sau**: số dòng, tổng cột tiền, số ô thiếu mỗi cột. Ghi nhật ký các dòng bị sửa hoặc loại. Tổng tiền đổi mà không quy tắc nào giải thích được thì mã đã làm việc không được yêu cầu.
 - Ghi **sổ giả định** cho mọi hằng số tự đặt (xem `quy-trinh-du-an.md`).
 - Không dán dữ liệu cá nhân thật vào công cụ bên ngoài. Dùng cấu trúc cột và vài dòng mẫu đã ẩn danh.
 
-### Bước 3 (A) — Phân tích theo đúng loại hình
+### Bước 3 (A): Phân tích theo đúng loại hình
 
 Chọn loại hình theo câu hỏi, không theo kỹ thuật quen tay. Dự án chỉ cần lên tới bậc mà quyết định đòi hỏi, nhưng không bỏ được bậc bên dưới.
 
 | Loại hình | Làm gì | Câu lệnh mẫu | Phải có trong kết quả |
 |---|---|---|---|
-| Mô tả | Hỏi → tính → đối chiếu → diễn giải. So mỗi đơn vị với chính nó ở kỳ trước. Dùng tỷ lệ hoặc bình quân để so đơn vị khác quy mô. Nêu cấp gộp. Coi chừng nghịch lý Simpson | `a1-mo-ta-bang-tai-lap.md` | Con số kiểm soát đã đối chiếu; diễn giải không chứa "do/vì/nhờ" |
-| Chẩn đoán | Viết giả thuyết cạnh tranh và **dấu vân tay** của từng giả thuyết *trước khi nhìn số*: ở đâu, ca nào, từ khi nào, điều gì *không* được xảy ra. Phân rã để khoanh vùng. Dùng **nhóm đối chứng** (chênh lệch kép) khi hai nguyên nhân trùng thời điểm | `a2-…dau-van-tay.md`, `a2-…phan-bien-ket-luan.md` | Mức kết luận (liên hệ / đóng góp / nhân quả); các giải thích đã loại và bằng phép thử nào |
-| Dự đoán | Biến mục tiêu đúng (nhu cầu ≠ số bán). Chỉ dùng đầu vào có sẵn tại thời điểm dự đoán. Chia dữ liệu theo thời gian, dự báo cuộn. Có mô hình cơ sở để so. Chọn thước đo hợp dữ liệu mất cân bằng | `a3-…du-bao-cuon.md`, `a3-…ra-soat-mo-hinh.md` | Sai số ngoài mẫu so với mô hình cơ sở; khoảng bất định; điều kiện còn dùng được |
-| Đề xuất | Biến quyết định, mục tiêu, ràng buộc cứng/mềm. Liệt kê mọi giả định ngầm (tuyến tính hay bão hòa). Tối ưu trên nhiều kịch bản thay vì một dự báo điểm. Kiểm độ nhạy; tự phản biện "lịch này thừa hay thiếu người nếu giả định sai" | `a4-…lap-mo-hinh-toi-uu.md`, `a4-…phan-bien-mo-hinh.md` | Phương án so với hiện hành; đánh đổi; giả định; kết quả độ nhạy |
+| Mô tả | Hỏi → tính → đối chiếu → diễn giải. So mỗi đơn vị với chính nó ở kỳ trước. Dùng tỷ lệ hoặc bình quân để so đơn vị khác quy mô. Nêu cấp gộp. Coi chừng nghịch lý Simpson. So cùng kỳ tháng 1–2 phải tính Tết rơi vào tháng nào. Phân biệt phần trăm với điểm phần trăm | `a1-mo-ta-bang-tai-lap.md` | Con số kiểm soát đã đối chiếu; diễn giải không chứa "do/vì/nhờ" |
+| Chẩn đoán | Viết giả thuyết cạnh tranh và **dấu vân tay** của từng giả thuyết *trước khi nhìn số*: ở đâu, ca nào, từ khi nào, điều gì *không* được xảy ra. Phân rã để khoanh vùng. Dùng **nhóm đối chứng** (sai biệt-trong-sai biệt, DiD) khi hai nguyên nhân trùng thời điểm; so khoảng cách hai nhóm **từng kỳ** trước sự kiện để kiểm xu hướng song song, rồi làm phép thử giả dược trên từng đơn vị đối chứng. Xét hồi quy về trung bình | `a2-…dau-van-tay.md`, `a2-…phan-bien-ket-luan.md` | Mức kết luận (liên hệ / đóng góp / nhân quả); các giải thích đã loại và bằng phép thử nào; xu hướng trước sự kiện |
+| Dự đoán | Biến mục tiêu đúng (nhu cầu ≠ số bán). Chỉ dùng đầu vào có sẵn tại thời điểm dự đoán. Chia dữ liệu theo thời gian, dự báo cuộn. Có mô hình cơ sở để so. Chọn thước đo hợp dữ liệu mất cân bằng; AUC cao một mình chưa đủ khi lớp dương hiếm. Đặt ngưỡng theo chi phí của hai loại sai. Dùng thẳng xác suất thì phải kiểm hiệu chuẩn | `a3-…du-bao-cuon.md`, `a3-…ra-soat-mo-hinh.md` | Sai số ngoài mẫu so với mô hình cơ sở; **khoảng dự đoán** (không gọi là khoảng tin cậy); điều kiện còn dùng được |
+| Đề xuất | Biến quyết định, mục tiêu, ràng buộc cứng/mềm. Liệt kê mọi giả định ngầm (tuyến tính hay bão hòa) và ràng buộc pháp lý không ai nhắc (nghỉ hằng tuần, giờ làm thêm). Tối ưu trên nhiều kịch bản thay vì một dự báo điểm. Kiểm độ nhạy; tự phản biện "lịch này thừa hay thiếu người nếu giả định sai" | `a4-…lap-mo-hinh-toi-uu.md`, `a4-…phan-bien-mo-hinh.md` | Phương án so với hiện hành; đánh đổi; giả định; kết quả độ nhạy. Chỉ gọi là "tối ưu" khi phương pháp bảo đảm; với heuristic, mô phỏng hay vài mức đem thử thì ghi "tốt nhất tìm được" |
 | Thích ứng/tự chủ | Quy tắc phát hiện thay đổi (vd. sai số > ngưỡng hai kỳ liền). Ngưỡng tự thực thi, ngưỡng dừng, nhật ký, kiểm chứng ngược, chạy song song trước khi giao quyền | `a5-thich-ung-dac-ta-tac-tu.md` | Bản đặc tả 7 thành phần; quyết định nào chỉ người phụ trách được chốt |
 
-Khi chạy được mã (Python/Excel) trên dữ liệu thật: tự viết mã, tự chạy, báo con số có kèm phép tính. Khi không chạy được: giao công thức hoặc mã cho người dùng chạy, và để ô `[…]` cho kết quả.
+Khi chạy được mã (Python/Excel) trên dữ liệu thật: tự viết mã, tự chạy, báo con số có kèm phép tính. Khi không chạy được: giao công thức hoặc mã cho người dùng chạy và để ô `[…]` cho kết quả.
 
 Kết thúc mỗi loại hình bằng một **phiếu chặng** gồm năm dòng S / O / A / R / Chuyển giao (xem `quy-trinh-du-an.md`). Dòng "Chuyển giao" ghi chặng này trao gì cho chặng sau. Không viết được dòng ấy thì kết quả có thể đúng nhưng chưa dùng vào đâu.
 
 **Phép thử nhanh trước khi báo động:** thay đổi có lặp lại theo mùa không? Có xảy ra ở nhóm tương tự không? Các chỉ số vận hành có đổi cùng lúc không? Mức thay đổi lớn nhất chưa chắc là vấn đề lớn nhất.
 
-### Bước 4 (R) — Trình bày
+### Bước 4 (R): Trình bày
 
 **Chọn hình thức:**
 
@@ -132,7 +138,7 @@ Kết thúc mỗi loại hình bằng một **phiếu chặng** gồm năm dòng
 4. Đoạn **"Điều có thể sai"**: giới hạn, chiều sai lệch, cách theo dõi.
 5. Dòng **"Cần anh/chị quyết định"** kèm hạn chót.
 
-Không đưa thuật ngữ kỹ thuật vào tóm tắt (chênh lệch kép, quy hoạch nguyên…). Thuật ngữ để ở phụ lục.
+Không đưa thuật ngữ kỹ thuật vào tóm tắt (sai biệt-trong-sai biệt, quy hoạch nguyên…). Thuật ngữ để ở phụ lục.
 
 **Câu chuyện dữ liệu** gồm bốn bước:
 1. Bối cảnh: ai nghe, muốn họ làm gì, vì sao phải quan tâm ngay.
@@ -142,11 +148,14 @@ Không đưa thuật ngữ kỹ thuật vào tóm tắt (chênh lệch kép, quy
 
 Đây phải là *data story* (câu chuyện sinh ra từ dữ liệu), không phải *story with data* (chọn số để đỡ cho kết luận có sẵn). Không dựng xung đột khi dữ liệu không có.
 
-### Bước 5 — Kiểm tra trung thực (bắt buộc trước khi giao)
+### Bước 5: Kiểm tra trung thực (bắt buộc trước khi giao)
 
 Đọc `references/kiem-tra-trung-thuc.md`; câu lệnh mẫu `r-02-kiem-muc-chac-chan.md`.
 
 - **Kiểm từng câu có số hoặc có kết luận:** con số nằm ở đâu trong bảng kết quả gốc; câu thuộc mức kết luận nào; câu có mạnh hơn bằng chứng không. Soi ba biến đổi tinh vi: làm tròn trôi, đổi đơn vị, đổi kỳ so sánh. Soi các từ nhân quả: "nhờ", "do", "đã giúp", "chắc chắn sẽ".
+- **Giá trị p** không phải xác suất giả thuyết đúng, cũng không đo độ lớn tác động. Viết kèm độ lớn và khoảng tin cậy.
+- **Mỗi tỷ lệ phần trăm phải trả lời được "phần trăm của tổng nào".** "85% ca đổi trả thuộc đối tác B" chưa nói gì nếu không biết B giao bao nhiêu phần trăm số đơn.
+- **Phép kiểm độ lớn:** nguyên nhân nêu ra có đủ sức tạo ra mức thay đổi quan sát được không? Nhân thử tỷ trọng với thời gian.
 - **Biểu đồ:** cột/thanh bắt đầu từ 0; không dùng 3D; không dùng hai trục tung khác thang; biểu đồ tròn ≤5 lát; bản đồ tô theo tỷ lệ; màu xanh dương–cam.
 - **Đóng khung:** đặt tương đối cạnh tuyệt đối, "được" cạnh "mất".
 - **Chống báo cáo chọn lọc:** ghi các phân tích đã chạy, kể cả kết quả không có ý nghĩa; ghi ai đặt hàng phân tích.
@@ -157,7 +166,7 @@ Không đưa thuật ngữ kỹ thuật vào tóm tắt (chênh lệch kép, quy
   2. Có kết luận nào chưa gắn với một phép phân tích cụ thể không?
   3. Có dữ liệu cá nhân nào đã đưa ra ngoài không?
 
-### Bước 6 — Đóng vòng SOAR
+### Bước 6: Đóng vòng SOAR
 
 Kết thúc bằng 1–3 câu hỏi tiếp theo mà kết quả gợi ra, cùng cách theo dõi kết quả sau khi khuyến nghị được áp dụng. Nếu có phần nào được tự động hóa, nêu kèm quyền hạn và ngưỡng dừng.
 
@@ -170,12 +179,13 @@ Kết thúc bằng 1–3 câu hỏi tiếp theo mà kết quả gợi ra, cùng 
 
 ## Danh sách kiểm tra cuối
 
-- [ ] Câu hỏi quyết định viết được trong một câu, có người sở hữu, có hạn
+- [ ] Câu hỏi quyết định viết được trong một câu, có người sở hữu, có hạn; hạn không nằm trước ngày đặt câu hỏi
 - [ ] Lớp 1 có số tự tính và có nguồn; bảng sáu cột dùng tên cột thật
 - [ ] Đơn vị quan sát và cấp gộp đã nêu; so sánh công bằng giữa đơn vị khác quy mô hoặc kỳ dài ngắn
-- [ ] Đúng loại hình; mọi câu kết luận đúng mức; giải thích thay thế đã xét
+- [ ] Đúng loại hình; mọi câu kết luận đúng mức; giải thích thay thế đã xét, kể cả hồi quy về trung bình
 - [ ] Mọi con số tái lập được và có con số kiểm soát đã đối chiếu
 - [ ] Sổ giả định có căn cứ; giả định có thể đổi kết luận đã kiểm độ nhạy
+- [ ] Giá trị p, khoảng tin cậy và khoảng dự đoán gọi đúng tên, giải thích đúng nghĩa
 - [ ] Biểu đồ đúng loại, có tiêu đề hành động, không mắc 7 lỗi
 - [ ] Tóm tắt điều hành: khuyến nghị đầu tiên, có "Điều có thể sai" và "Cần anh/chị quyết định"
 - [ ] Có khối "Giới hạn", nhật ký AI và câu hỏi tiếp theo

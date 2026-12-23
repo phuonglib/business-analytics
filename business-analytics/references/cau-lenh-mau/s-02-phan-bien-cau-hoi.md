@@ -1,8 +1,8 @@
-# Câu lệnh mẫu 2 — Nhờ AI phản biện một câu hỏi phân tích
+# Câu lệnh mẫu 2: Nhờ AI phản biện một câu hỏi phân tích
 
 **Dùng ở:** Chương 2, mục “Xác định câu hỏi trong kỷ nguyên trí tuệ nhân tạo tạo sinh”.
 
-**Mục đích:** đảo vai — AI không viết câu hỏi thay bạn mà chỉ ra những chỗ câu hỏi của bạn còn có thể hiểu theo hai cách. Dùng sau khi đã có một câu hỏi mình tin là tốt (chẳng hạn câu được chọn từ bảng của câu lệnh mẫu 1).
+**Mục đích:** đảo vai. AI không viết câu hỏi thay bạn, nó chỉ ra những chỗ câu hỏi của bạn còn có thể hiểu theo hai cách. Câu lệnh in trong sách có năm điểm; bản này thêm điểm (5) về hành động. Dùng sau khi đã có một câu hỏi mình tin là tốt (chẳng hạn câu được chọn từ bảng của câu lệnh mẫu 1).
 
 ## Câu lệnh
 
@@ -29,7 +29,7 @@ Trả lời ngắn, đúng sáu mục.
 
 ## Kết quả kỳ vọng
 
-Sáu nhóm nhận xét ngắn, mỗi nhóm chỉ ra một chỗ câu hỏi còn mơ hồ. Kết quả tốt không phải là một câu hỏi mới hoàn chỉnh, mà là một danh sách những điều cần hỏi lại người đặt hàng phân tích.
+Sáu nhóm nhận xét ngắn, mỗi nhóm chỉ ra một chỗ câu hỏi còn mơ hồ. Thứ cần nhận về là danh sách những điều phải hỏi lại người đặt hàng phân tích, không phải một câu hỏi mới viết sẵn.
 
 ## Lưu ý kiểm chứng
 

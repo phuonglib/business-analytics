@@ -1,6 +1,6 @@
 # Câu lệnh mẫu theo bước SOAR
 
-Các câu lệnh trong thư mục này lấy từ học liệu đi kèm giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định*. Tên tệp được đặt lại theo bước SOAR. Nội dung giữ nguyên, nên vẫn còn các tham chiếu tới tệp của dự án Sáu Phố (sheet `MoTa`, `02-chan-doan.py`…). Các tham chiếu ấy chỉ là ví dụ.
+Các câu lệnh trong thư mục này lấy từ học liệu đi kèm giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định*. Tên tệp được đặt lại theo bước SOAR. Nội dung giữ nguyên theo bản V5, nên vẫn còn các tham chiếu tới tệp của dự án Sáu Phố (sheet `MoTa`, `02-chan-doan.py`…). Các tham chiếu ấy chỉ là ví dụ.
 
 Mỗi tệp có cùng bố cục: **Dùng ở**, **Mục đích**, **Câu lệnh** (chỗ điền trong `[ ]`), **Kết quả kỳ vọng**, **Lưu ý kiểm chứng**.
 
@@ -23,10 +23,10 @@ Mỗi tệp có cùng bố cục: **Dùng ở**, **Mục đích**, **Câu lệnh
 | A · Chẩn đoán | `a2-chan-doan-gia-thuyet-dau-van-tay.md` | Giả thuyết cạnh tranh, dấu vân tay, nhóm đối chứng |
 | A · Chẩn đoán | `a2-chan-doan-phan-bien-ket-luan.md` | Xếp mức kết luận, ≥4 giải thích thay thế kèm phép kiểm, viết lại đúng mức |
 | A · Dự đoán | `a3-du-doan-ma-du-bao-cuon.md` | Mã dự báo cuộn có chặn rò rỉ tương lai |
-| A · Dự đoán | `a3-du-doan-ra-soat-mo-hinh.md` | Rà mô hình theo 6 điểm: mục tiêu, rò rỉ, chia dữ liệu, mô hình cơ sở, thước đo, công bằng |
+| A · Dự đoán | `a3-du-doan-ra-soat-mo-hinh.md` | Rà mô hình theo 6 điểm: mục tiêu, rò rỉ, chia dữ liệu, mô hình cơ sở, thước đo và hiệu chuẩn, công bằng |
 | A · Đề xuất | `a4-de-xuat-lap-mo-hinh-toi-uu.md` | Lập mô hình tối ưu từ mô tả bằng lời, giả định, 3 phép thử hợp lý |
 | A · Đề xuất | `a4-de-xuat-phan-bien-mo-hinh.md` | Tìm giả định ngầm và hướng sai lệch (thừa/thiếu, phóng đại/đánh giá thấp) |
 | A · Thích ứng | `a5-thich-ung-dac-ta-tac-tu.md` | Đặc tả vận hành tác tử 7 thành phần, 10 tình huống kiểm thử |
 | R | `r-01-tom-tat-dieu-hanh.md` | Tóm tắt điều hành ≤350 từ, khuyến nghị đứng đầu |
-| R | `r-02-kiem-muc-chac-chan.md` | Kiểm từng câu: nguồn con số, mức kết luận |
+| R | `r-02-kiem-muc-chac-chan.md` | Kiểm từng câu: nguồn con số, mức kết luận, cách đọc giá trị p, mẫu số của tỷ lệ |
 | Mọi bước | `mau-nhat-ky-dung-ai.md` | Nhật ký dùng AI và ba câu hỏi trước khi nộp |

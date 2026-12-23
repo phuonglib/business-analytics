@@ -4,7 +4,7 @@
 
 **Mục đích:** nhờ AI viết mã Python đánh giá vài mô hình dự báo đơn giản theo
 kiểu cuộn tuần. Rủi ro lớn nhất của mã do AI viết ở bài toán này là **rò rỉ dữ
-liệu tương lai** — dùng nhầm số của chính tuần đang dự báo — khiến sai số đẹp giả.
+liệu tương lai**, tức dùng nhầm số của chính tuần đang dự báo, khiến sai số đẹp giả.
 
 ## Prompt
 
@@ -41,4 +41,4 @@ gộp lại (khoảng 8,9%), mô hình A kém nhất (khoảng 11,8%).
 - So kết quả với `03-du-doan.py` hoặc sheet `DuDoan_KiemTra`. Lệch vài phần nghìn
   là do làm tròn; lệch hàng điểm phần trăm là sai logic.
 - Kiểm tra biến mục tiêu: nếu AI lặng lẽ đổi sang "ly bán được" thì dự báo ca Trưa
-  của CH03 sẽ thấp hơn khoảng 12% — đúng cạm bẫy mà chương cảnh báo.
+  của CH03 sẽ thấp hơn khoảng 12%. Tài liệu hướng dẫn cảnh báo đúng cạm bẫy này ở Chặng 3.

@@ -65,7 +65,7 @@ doi_q4 = 100 * (dtn["Q4"] / dtn["H1"] - 1)
 t = d.groupby(["ma_cua_hang", "thang"]).agg(h=("don_ud_huy", "sum"), dat=("don_ud_dat", "sum"))
 huy_thang = (100 * t["h"] / t["dat"]).unstack()
 
-# ── Chặng 2 (chẩn đoán): phân rã theo ca, chênh lệch kép, cơ chế ─────────
+# ── Chặng 2 (chẩn đoán): phân rã theo ca, sai biệt-trong-sai biệt, cơ chế ─
 w = d[d["ngay"].between(*TRUOC) | d["ngay"].between(*SAU)].copy()
 w["gd"] = np.where(w["ngay"] <= pd.Timestamp(TRUOC[1]), "truoc", "sau")
 c3, dc = w[w["ma_cua_hang"] == "CH03"], w[w["ma_cua_hang"].isin(DOI_CHUNG)]
@@ -88,6 +88,13 @@ for c in CA:
 
 tr = lambda g, gd: g[(g["ca"] == "Trưa") & (g["gd"] == gd)]
 kep_huy = (huy(tr(c3, "sau")) - huy(tr(c3, "truoc"))) - (huy(tr(dc, "sau")) - huy(tr(dc, "truoc")))
+# Xu hướng song song: khoảng cách CH03 − đối chứng theo TỪNG tháng, không chỉ mức trung bình
+cach = {}
+for th in range(1, 10):
+    a, b = (g[(g["ca"] == "Trưa") & (g["thang"] == th)] for g in (c3, dc))
+    cach[th] = huy(a) - huy(b)
+cach_truoc = [cach[m] for m in range(1, 7)]
+cach_sau = [cach[m] for m in range(7, 10)]
 q = {f"{a}_{gd}": tr(g, gd)["ly_tai_quay"].mean() for a, g in (("c3", c3), ("dc", dc)) for gd in ("truoc", "sau")}
 kep_quay = 100 * (q["c3_sau"] / q["c3_truoc"] - q["dc_sau"] / q["dc_truoc"])
 o = {f"{a}_{gd}": tr(g, gd)["don_ud_dat"].mean() for a, g in (("c3", c3), ("dc", dc)) for gd in ("truoc", "sau")}
@@ -112,7 +119,9 @@ kiem = [
     ("Số dòng ca làm việc", so(so_dong), "8.688"),
     ("Doanh thu toàn chuỗi 2025 (tỷ đồng)", so(tong_dt / 1e9, 2), "50,13"),
     ("CH03: DT/ngày Q3 so với H1", pt(doi_q3["CH03"]), "-3,9%"),
-    ("Chênh lệch kép tỷ lệ hủy ca Trưa (điểm %)", so(kep_huy, 1), "18,9"),
+    ("DiD tỷ lệ hủy ca Trưa (điểm %)", so(kep_huy, 1), "18,9"),
+    ("Khoảng cách từng tháng T1–T6 (điểm %)", f"{so(min(cach_truoc), 1)}..{so(max(cach_truoc), 1)}", "-0,9..1,8"),
+    ("Khoảng cách từng tháng T7–T9 (điểm %)", f"{so(min(cach_sau), 1)}..{so(max(cach_sau), 1)}", "17,2..22,5"),
     ("Thiệt hại CH03 ca Trưa (triệu đồng/tuần)", so(mat_tuan / 1e6, 2), "5,03"),
 ]
 print("Đối chiếu với con số kiểm soát (học liệu Sáu Phố, 01-mo-ta.py / 02-chan-doan.py):")
@@ -231,9 +240,9 @@ footer ul{{margin:4px 0 0;padding-left:18px}}
 </header>
 
 <section class="kpis">
-<div class="kpi"><div class="k">DT bình quân/ngày CH03, quý III</div><div class="v">{so(dtn.loc["CH03", "Q3"] / 1e6, 2)} tr</div><div class="c">{pt(doi_q3["CH03"])} so với nửa đầu năm · chuỗi còn lại tăng (trừ CH05 nghỉ hè)</div></div>
+<div class="kpi"><div class="k">DT bình quân/ngày CH03, quý III</div><div class="v">{so(dtn.loc["CH03", "Q3"] / 1e6, 2)} tr</div><div class="c">{pt(doi_q3["CH03"])} so với nửa đầu năm · ba cửa hàng tăng, CH04 đi ngang, CH05 nghỉ hè</div></div>
 <div class="kpi alert"><div class="k">Tỷ lệ hủy đơn UD, ca Trưa CH03 (T7–T9)</div><div class="v">{pt(tr_ca["huy_sau"])}</div><div class="c">trước: {pt(tr_ca["huy_truoc"])} · đối chứng CH01/02/06: {pt(huy(tr(dc, "sau")))} · riêng CH03 +{so(kep_huy, 1)} điểm %</div></div>
-<div class="kpi"><div class="k">Đơn UD khách đặt/ngày, ca Trưa CH03</div><div class="v">{so(tr_ca["dat_sau"], 1)}</div><div class="c">trước: {so(tr_ca["dat_truoc"], 1)} · nhu cầu không giảm (chênh lệch kép {pt(kep_dat)})</div></div>
+<div class="kpi"><div class="k">Đơn UD khách đặt/ngày, ca Trưa CH03</div><div class="v">{so(tr_ca["dat_sau"], 1)}</div><div class="c">trước: {so(tr_ca["dat_truoc"], 1)} · nhu cầu không giảm (so với đối chứng {pt(kep_dat)})</div></div>
 <div class="kpi alert"><div class="k">Thiệt hại ước tính, ca Trưa CH03</div><div class="v">{so(mat_tuan / 1e6, 2)} tr/tuần</div><div class="c">lương thêm 1 người ca Trưa: {so(luong_tuan / 1e6, 2)} tr/tuần</div></div>
 </section>
 
@@ -256,12 +265,12 @@ footer ul{{margin:4px 0 0;padding-left:18px}}
 <footer>
 <div><b>Giới hạn của dashboard này</b><ul>
 <li>Dữ liệu mô phỏng của doanh nghiệp giả định; dùng để minh họa phương pháp, không rút kết luận cho doanh nghiệp thật.</li>
-<li>Mức kết luận: chẩn đoán có nhóm đối chứng (chênh lệch kép) và trình tự thời gian, chưa phải thử nghiệm ngẫu nhiên.</li>
+<li>Mức kết luận: chẩn đoán có nhóm đối chứng và trình tự thời gian, chưa phải thử nghiệm ngẫu nhiên. Trước 1/7, khoảng cách từng tháng giữa CH03 và đối chứng chỉ từ {so(min(cach_truoc), 1)} đến {so(max(cach_truoc), 1)} điểm; sau đó từ {so(min(cach_sau), 1)} đến {so(max(cach_sau), 1)} điểm.</li>
 <li>Khách tại quầy bỏ về không để lại dữ liệu: phần mất tại quầy ({so(ly_quay_mat)} ly) là ước lượng, nhiều khả năng còn thiếu.</li>
 <li>Mưa đã được kiểm và loại: nó đổi kênh mua ở ca chiều tối của mọi cửa hàng, không giải thích riêng ca Trưa CH03.</li></ul></div>
 <div><b>Định nghĩa &amp; nguồn</b><ul>
 <li>Tỷ lệ hủy = đơn UD bị hủy ÷ đơn UD đã đặt (gồm cả đơn hủy). DT/ngày = doanh thu gộp ÷ số ngày mở cửa.</li>
-<li>Chênh lệch kép = (CH03 sau − trước) − (đối chứng sau − trước); trước 1/1–30/6, sau 1/7–30/9; đối chứng CH01, CH02, CH06.</li>
+<li>Sai biệt-trong-sai biệt (DiD) = (CH03 sau − trước) − (đối chứng sau − trước); trước 1/1–30/6, sau 1/7–30/9; đối chứng CH01, CH02, CH06.</li>
 <li>Thiệt hại = ly UD hủy thêm × SDĐP ly UD + ly tại quầy mất thêm × SDĐP ly tại quầy, 1/7–31/12, chia số tuần.</li>
 <li>Con số kiểm soát đã đối chiếu với học liệu: {", ".join(f"{t_} {v_}" for t_, v_, _ in kiem[1:3])}.</li></ul></div>
 </footer>

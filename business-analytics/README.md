@@ -1,6 +1,6 @@
 # business-analytics
 
-Skill phân tích kinh doanh trọn vòng **SOAR**: xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo. Skill dựa trên giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định* (Nguyễn Ngọc Bình Phương) và học liệu đi kèm. Dùng chung cho **Claude Code, Codex và Antigravity**.
+Skill phân tích kinh doanh trọn vòng **SOAR**: xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo. Skill dựa trên giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định* (Nguyễn Ngọc Bình Phương, bản V5) và học liệu đi kèm. Dùng chung cho **Claude Code, Codex và Antigravity**.
 
 Skill dẫn tác tử:
 - biến một nỗi lo mơ hồ của quản lý thành câu hỏi quyết định và bảng sáu cột;
@@ -13,7 +13,7 @@ Skill dẫn tác tử:
 
 | Nguồn | Đóng góp |
 |---|---|
-| Giáo trình (Ch.1–11) | SOAR, phễu 4 lớp, câu hỏi quyết định, năm loại hình và giới hạn kết luận, chọn biểu đồ, 7 lỗi thiết kế, dashboard theo cấp, KPI theo chức năng, kể chuyện 4 bước, kiểm tra trung thực |
+| Giáo trình (Ch.1–11) | SOAR, phễu 4 lớp, câu hỏi quyết định, phiếu thiết kế 11 dòng, năm loại hình và giới hạn kết luận, chọn biểu đồ, 7 lỗi thiết kế, dashboard theo cấp, KPI theo chức năng, kể chuyện 4 bước, kiểm tra trung thực |
 | Học liệu đi kèm | 14 câu lệnh mẫu theo bước SOAR, mẫu nhật ký dùng AI; dự án Sáu Phố: phiếu chặng, sổ giả định, mốc nộp, bảy lỗi hay gặp, tiêu chí đánh giá, ví dụ mẫu 5 chặng có số thật, mẫu tóm tắt điều hành |
 | `dashboard-builder` (affaan-m/ecc) | Bắt đầu từ câu hỏi người vận hành, cắt panel trang trí, bộ panel Grafana/Kafka/Elasticsearch/API |
 | `data-storytelling` (wshobson/agents) | Khung câu chuyện, bóc lớp dần, mẫu slide và báo cáo một trang, công thức tiêu đề, cách nói về bất định |
@@ -36,7 +36,7 @@ business-analytics/
 │   ├── README.md
 │   ├── bao-cao-mau.md                # sản phẩm tác tử giao, đi đủ Bước 0 → 6
 │   ├── dashboard-ch03.html           # dashboard có thanh trượt thử giả định
-│   └── tao-dashboard.py              # tự tính lại từ CSV, đối chiếu 5 con số kiểm soát
+│   └── tao-dashboard.py              # tự tính lại từ CSV, đối chiếu 7 con số kiểm soát
 ├── install.ps1
 └── README.md
 ```
@@ -57,9 +57,23 @@ Chạy trong thư mục `business-analytics`. Lệnh này chép `SKILL.md` và `
 
 Codex và Antigravity đã đổi đường dẫn qua các phiên bản, nên script chép vào cả hai vị trí. Nếu skill hiện hai lần trong công cụ, xóa một bản. Chỉ cài cho một công cụ: thêm `-Target claude`, `-Target codex` hoặc `-Target antigravity`.
 
+Trên macOS hoặc Linux, chép bằng tay, ví dụ cho Claude Code:
+
+```bash
+mkdir -p ~/.claude/skills/business-analytics && cp -R SKILL.md references ~/.claude/skills/business-analytics/
+```
+
 Trên Claude.ai (web/desktop): nén thư mục (bỏ `demo/`) thành `.zip` rồi tải lên ở Settings → Capabilities → Skills.
 
 Nếu đã cài bản cũ tên `phan-tich-bao-cao-soar`, xóa thư mục đó trong các vị trí trên để tránh hai skill trùng việc.
+
+## Thay đổi ở bản 3.0.0
+
+Cập nhật theo bản V5 của giáo trình:
+- dự đoán là ước lượng điều chưa biết, không chỉ điều sẽ xảy ra; thêm bảng câu dễ xếp nhầm và phiếu thiết kế câu hỏi 11 dòng;
+- cách đọc giá trị p, cỡ mẫu, khoảng tin cậy và khoảng dự đoán, phần trăm và điểm phần trăm, Tết khi so cùng kỳ, 34 tỉnh thành từ 01/7/2025;
+- "chênh lệch kép" đổi tên thành "sai biệt-trong-sai biệt"; thêm phép kiểm xu hướng song song theo từng kỳ và phép thử giả dược;
+- sửa ví dụ sai số (lỗi thanh toán iOS, công ty điện máy) và mốc thời gian trong ví dụ Sáu Phố.
 
 ## Demo
 
@@ -78,4 +92,4 @@ Mọi con số đã đối chiếu với học liệu.
 - "Dựng dashboard Power BI cho giám đốc tài chính, theo dõi theo quý."
 - "Viết tóm tắt điều hành từ các kết quả này: [dán]"
 - "Rà giúp báo cáo này có kết luận quá tay không: [dán]"
-- "Tôi cần làm đề tài phân tích cho học phần, bắt đầu thế nào?"
+- "Tôi cần làm đồ án phân tích cho môn học, bắt đầu thế nào?"

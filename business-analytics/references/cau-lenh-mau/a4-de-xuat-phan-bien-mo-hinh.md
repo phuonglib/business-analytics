@@ -37,10 +37,10 @@ Không đề xuất mô hình mới phức tạp hơn. Chỉ phản biện mô h
 ## Kết quả kỳ vọng
 
 - Nhận ra rằng bỏ qua khách tại quầy bỏ về làm **đánh giá thấp** lợi ích của việc
-  thêm người — sai lệch đi về phía thận trọng.
+  thêm người, tức sai lệch đi về phía thận trọng.
 - Nhận ra mô hình giả định công suất 20 ly/người/giờ như nhau cho mọi nhân viên và
-  mọi ca; nhân viên mới vào thường chậm hơn.
-- Đề xuất thử độ nhạy với: định mức công suất (18 và 22), độ rộng của các kịch bản,
+  mọi ca. Nhân viên mới vào thường chậm hơn.
+- Đề xuất thử độ nhạy với: định mức công suất (18 và 22), độ rộng của các kịch bản
   và hệ số β.
 
 ## Lưu ý kiểm chứng
