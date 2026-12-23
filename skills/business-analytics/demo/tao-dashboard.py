@@ -4,7 +4,7 @@
 
     python tao-dashboard.py [đường-dẫn-thư-mục-du-lieu]
 
-Mặc định đọc ../../hoc-lieu/du-an-sau-pho/du-lieu. Script tự tính mọi con số từ
+Mặc định đọc ../../../hoc-lieu/du-an-sau-pho/du-lieu. Script tự tính mọi con số từ
 CSV (không chép số), in bảng đối chiếu với các con số kiểm soát của học liệu,
 rồi ghi dashboard-ch03.html (tự chứa, không cần mạng).
 
@@ -19,7 +19,7 @@ import numpy as np
 import pandas as pd
 
 GOC = os.path.dirname(os.path.abspath(__file__))
-DL = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "..", "..", "hoc-lieu", "du-an-sau-pho", "du-lieu")
+DL = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "..", "..", "..", "hoc-lieu", "du-an-sau-pho", "du-lieu")
 RA = os.path.join(GOC, "dashboard-ch03.html")
 
 # Giả định của dự án Sáu Phố (sổ giả định) — giữ đúng như học liệu.

@@ -10,11 +10,13 @@ Demo cho thấy skill đi trọn một vòng SOAR trên dữ liệu **mô phỏn
 
 ## Chạy lại
 
-Cần Python 3.9+ với pandas và numpy, cùng thư mục dữ liệu `hoc-lieu/du-an-sau-pho/du-lieu`.
+Cần Python 3.9+ với pandas và numpy. Khi tải cả kho về, script tự đọc dữ liệu ở `hoc-lieu/du-an-sau-pho/du-lieu`. Chạy trong thư mục `skills/business-analytics`:
 
 ```bash
-python3 demo/tao-dashboard.py <đường-dẫn>/hoc-lieu/du-an-sau-pho/du-lieu
+python3 demo/tao-dashboard.py
 ```
+
+Nếu dữ liệu nằm ở chỗ khác, thêm đường dẫn thư mục dữ liệu vào cuối lệnh.
 
 Trên Windows dùng `python` thay cho `python3`.
 

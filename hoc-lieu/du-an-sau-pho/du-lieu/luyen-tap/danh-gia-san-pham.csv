@@ -1,0 +1,901 @@
+﻿ma_danh_gia,ma_san_pham,ma_khach_hang,diem_sao,noi_dung,ngay_danh_gia
+DG00001,SP039,KH0168,3,"Tạm ổn, chưa có gì đặc biệt.",2024-02-09
+DG00002,SP001,KH0459,5,Chất lượng tốt hơn mong đợi.,2024-12-21
+DG00003,SP017,KH0439,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-03
+DG00004,SP030,KH0557,5,Chất lượng tốt hơn mong đợi.,2024-02-05
+DG00005,SP022,KH0285,4,Chất lượng tốt hơn mong đợi.,2024-01-01
+DG00006,SP038,KH0513,1,"Không giống hình, thất vọng.",2024-02-12
+DG00007,SP007,KH0313,5,"Dùng rất ổn, đáng tiền.",2024-06-12
+DG00008,SP018,KH0323,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-28
+DG00009,SP027,KH0281,2,"Không giống hình, thất vọng.",2024-12-20
+DG00010,SP019,KH0777,2,Giao chậm gần hai tuần.,2024-01-28
+DG00011,SP009,KH0665,3,Ổn nhưng đóng gói hơi sơ sài.,2024-10-11
+DG00012,SP009,KH0629,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-09
+DG00013,SP013,KH0057,4,Chất lượng tốt hơn mong đợi.,2024-06-22
+DG00014,SP002,KH0165,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-29
+DG00015,SP004,KH0557,5,Chất lượng tốt hơn mong đợi.,2024-10-23
+DG00016,SP036,KH0437,3,"Tạm ổn, chưa có gì đặc biệt.",2024-10-01
+DG00017,SP002,KH0596,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-18
+DG00018,SP012,KH0568,4,Chất lượng tốt hơn mong đợi.,2024-12-19
+DG00019,SP001,KH0027,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-10
+DG00020,SP026,KH0055,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-12
+DG00021,SP037,KH0630,2,Dùng được ba hôm là hỏng.,2024-09-23
+DG00022,SP032,KH0171,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-29
+DG00023,SP032,KH0022,5,"Dùng rất ổn, đáng tiền.",2024-12-20
+DG00024,SP006,KH0760,2,Giá cao so với chất lượng.,2024-02-10
+DG00025,SP016,KH0227,2,Giao chậm gần hai tuần.,2024-08-20
+DG00026,SP001,KH0056,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-12
+DG00027,SP004,KH0724,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-30
+DG00028,SP036,KH0007,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-04
+DG00029,SP018,KH0641,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-12
+DG00030,SP009,KH0355,1,Giá cao so với chất lượng.,2024-10-13
+DG00031,SP003,KH0448,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-12
+DG00032,SP034,KH0296,4,Chất lượng tốt hơn mong đợi.,2024-11-05
+DG00033,SP019,KH0354,5,Chất lượng tốt hơn mong đợi.,2024-04-16
+DG00034,SP017,KH0599,4,"Hàng đúng mô tả, pin trâu.",2024-07-09
+DG00035,SP033,KH0501,1,"Hàng lỗi, phải đổi trả mất công.",2024-04-16
+DG00036,SP015,KH0326,2,Dùng được ba hôm là hỏng.,2024-10-17
+DG00037,SP008,KH0684,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-16
+DG00038,SP012,KH0584,4,"Hàng đúng mô tả, pin trâu.",2024-07-27
+DG00039,SP036,KH0046,3,Ổn nhưng đóng gói hơi sơ sài.,2024-10-30
+DG00040,SP031,KH0189,4,"Hàng đúng mô tả, pin trâu.",2024-11-28
+DG00041,SP033,KH0094,3,"Bình thường, đúng tầm giá.",2024-09-21
+DG00042,SP001,KH0427,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-12
+DG00043,SP010,KH0195,4,"Dùng rất ổn, đáng tiền.",2024-03-08
+DG00044,SP040,KH0172,1,"Không giống hình, thất vọng.",2024-10-02
+DG00045,SP039,KH0413,4,"Hàng đúng mô tả, pin trâu.",2024-06-29
+DG00046,SP015,KH0677,5,"Dùng rất ổn, đáng tiền.",2024-06-18
+DG00047,SP038,KH0641,5,Chất lượng tốt hơn mong đợi.,2024-08-11
+DG00048,SP033,KH0370,5,Chất lượng tốt hơn mong đợi.,2024-09-07
+DG00049,SP007,KH0101,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-19
+DG00050,SP027,KH0523,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-08
+DG00051,SP026,KH0670,3,"Bình thường, đúng tầm giá.",2024-01-19
+DG00052,SP006,KH0668,2,"Không giống hình, thất vọng.",2024-07-18
+DG00053,SP009,KH0753,5,"Hàng đúng mô tả, pin trâu.",2024-02-19
+DG00054,SP018,KH0085,5,"Dùng rất ổn, đáng tiền.",2024-10-29
+DG00055,SP035,KH0408,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-29
+DG00056,SP003,KH0185,3,Ổn nhưng đóng gói hơi sơ sài.,2024-01-23
+DG00057,SP015,KH0366,4,"Hàng đúng mô tả, pin trâu.",2024-12-27
+DG00058,SP028,KH0441,5,"Dùng rất ổn, đáng tiền.",2024-12-06
+DG00059,SP021,KH0229,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-02
+DG00060,SP005,KH0686,5,Chất lượng tốt hơn mong đợi.,2024-08-21
+DG00061,SP040,KH0359,3,"Tạm ổn, chưa có gì đặc biệt.",2024-10-23
+DG00062,SP007,KH0780,1,Dùng được ba hôm là hỏng.,2024-09-08
+DG00063,SP026,KH0639,3,"Bình thường, đúng tầm giá.",2024-11-20
+DG00064,SP006,KH0090,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-11
+DG00065,SP034,KH0327,3,"Bình thường, đúng tầm giá.",2024-09-16
+DG00066,SP025,KH0076,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-30
+DG00067,SP012,KH0033,3,Ổn nhưng đóng gói hơi sơ sài.,2024-12-19
+DG00068,SP028,KH0114,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-22
+DG00069,SP036,KH0448,1,"Hàng lỗi, phải đổi trả mất công.",2024-05-29
+DG00070,SP019,KH0230,2,Giao chậm gần hai tuần.,2024-12-24
+DG00071,SP027,KH0104,1,"Không giống hình, thất vọng.",2024-06-19
+DG00072,SP018,KH0746,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-27
+DG00073,SP022,KH0654,3,Ổn nhưng đóng gói hơi sơ sài.,2024-12-25
+DG00074,SP022,KH0011,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-31
+DG00075,SP003,KH0630,5,"Dùng rất ổn, đáng tiền.",2024-05-23
+DG00076,SP032,KH0450,2,Dùng được ba hôm là hỏng.,2024-03-09
+DG00077,SP016,KH0710,4,"Hàng đúng mô tả, pin trâu.",2024-08-31
+DG00078,SP014,KH0759,2,Dùng được ba hôm là hỏng.,2024-05-21
+DG00079,SP002,KH0460,4,"Dùng rất ổn, đáng tiền.",2024-05-21
+DG00080,SP036,KH0016,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-30
+DG00081,SP039,KH0788,5,Chất lượng tốt hơn mong đợi.,2024-03-25
+DG00082,SP009,KH0401,5,Chất lượng tốt hơn mong đợi.,2024-11-30
+DG00083,SP034,KH0197,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-26
+DG00084,SP014,KH0269,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-19
+DG00085,SP029,KH0380,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-01
+DG00086,SP001,KH0468,4,"Hàng đúng mô tả, pin trâu.",2024-08-29
+DG00087,SP023,KH0509,2,"Không giống hình, thất vọng.",2024-02-29
+DG00088,SP037,KH0556,5,"Dùng rất ổn, đáng tiền.",2024-11-21
+DG00089,SP020,KH0426,5,"Dùng rất ổn, đáng tiền.",2024-06-08
+DG00090,SP018,KH0389,5,Chất lượng tốt hơn mong đợi.,2024-04-27
+DG00091,SP018,KH0612,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-20
+DG00092,SP005,KH0332,5,"Dùng rất ổn, đáng tiền.",2024-06-06
+DG00093,SP008,KH0375,3,"Bình thường, đúng tầm giá.",2024-09-09
+DG00094,SP038,KH0018,2,"Hàng lỗi, phải đổi trả mất công.",2024-02-24
+DG00095,SP027,KH0189,3,"Bình thường, đúng tầm giá.",2024-09-04
+DG00096,SP021,KH0047,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-10
+DG00097,SP010,KH0324,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-26
+DG00098,SP014,KH0615,5,"Hàng đúng mô tả, pin trâu.",2024-07-18
+DG00099,SP036,KH0216,2,"Không giống hình, thất vọng.",2024-02-14
+DG00100,SP010,KH0310,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-08
+DG00101,SP030,KH0545,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-27
+DG00102,SP021,KH0515,2,Giao chậm gần hai tuần.,2024-01-23
+DG00103,SP023,KH0724,4,Chất lượng tốt hơn mong đợi.,2024-11-18
+DG00104,SP036,KH0206,2,"Không giống hình, thất vọng.",2024-12-15
+DG00105,SP008,KH0703,5,"Hàng đúng mô tả, pin trâu.",2024-09-04
+DG00106,SP032,KH0527,4,"Dùng rất ổn, đáng tiền.",2024-10-22
+DG00107,SP007,KH0538,5,Chất lượng tốt hơn mong đợi.,2024-09-12
+DG00108,SP021,KH0684,3,"Bình thường, đúng tầm giá.",2024-03-02
+DG00109,SP023,KH0437,5,"Dùng rất ổn, đáng tiền.",2024-09-26
+DG00110,SP030,KH0263,3,"Bình thường, đúng tầm giá.",2024-12-25
+DG00111,SP011,KH0644,5,"Dùng rất ổn, đáng tiền.",2024-04-03
+DG00112,SP011,KH0441,2,"Không giống hình, thất vọng.",2024-03-03
+DG00113,SP006,KH0666,1,Giá cao so với chất lượng.,2024-09-30
+DG00114,SP031,KH0156,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-06
+DG00115,SP037,KH0217,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-24
+DG00116,SP022,KH0339,4,"Dùng rất ổn, đáng tiền.",2024-06-16
+DG00117,SP012,KH0483,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-23
+DG00118,SP001,KH0305,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-10
+DG00119,SP027,KH0269,3,Ổn nhưng đóng gói hơi sơ sài.,2024-02-08
+DG00120,SP023,KH0097,1,"Hàng lỗi, phải đổi trả mất công.",2024-08-07
+DG00121,SP027,KH0293,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-27
+DG00122,SP019,KH0625,4,Chất lượng tốt hơn mong đợi.,2024-09-12
+DG00123,SP004,KH0098,5,"Dùng rất ổn, đáng tiền.",2024-10-20
+DG00124,SP010,KH0746,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-12
+DG00125,SP030,KH0059,4,"Hàng đúng mô tả, pin trâu.",2024-12-08
+DG00126,SP039,KH0337,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-01
+DG00127,SP004,KH0173,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-28
+DG00128,SP001,KH0669,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-25
+DG00129,SP021,KH0350,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-26
+DG00130,SP010,KH0724,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-30
+DG00131,SP029,KH0730,3,"Bình thường, đúng tầm giá.",2024-03-16
+DG00132,SP013,KH0525,4,Chất lượng tốt hơn mong đợi.,2024-04-16
+DG00133,SP029,KH0362,4,"Dùng rất ổn, đáng tiền.",2024-02-23
+DG00134,SP010,KH0466,5,Chất lượng tốt hơn mong đợi.,2024-03-18
+DG00135,SP010,KH0609,4,Chất lượng tốt hơn mong đợi.,2024-09-09
+DG00136,SP006,KH0204,3,Ổn nhưng đóng gói hơi sơ sài.,2024-11-09
+DG00137,SP035,KH0756,3,"Bình thường, đúng tầm giá.",2024-03-25
+DG00138,SP018,KH0018,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-12
+DG00139,SP014,KH0472,1,"Không giống hình, thất vọng.",2024-12-03
+DG00140,SP015,KH0733,5,Chất lượng tốt hơn mong đợi.,2024-10-31
+DG00141,SP040,KH0603,2,Giá cao so với chất lượng.,2024-01-22
+DG00142,SP035,KH0061,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-13
+DG00143,SP015,KH0205,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-14
+DG00144,SP029,KH0353,5,"Dùng rất ổn, đáng tiền.",2024-05-14
+DG00145,SP015,KH0398,3,"Bình thường, đúng tầm giá.",2024-01-01
+DG00146,SP013,KH0247,3,Ổn nhưng đóng gói hơi sơ sài.,2024-11-27
+DG00147,SP005,KH0182,5,Chất lượng tốt hơn mong đợi.,2024-11-04
+DG00148,SP012,KH0640,5,"Hàng đúng mô tả, pin trâu.",2024-10-27
+DG00149,SP037,KH0687,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-14
+DG00150,SP013,KH0559,4,"Dùng rất ổn, đáng tiền.",2024-04-01
+DG00151,SP006,KH0147,2,"Hàng lỗi, phải đổi trả mất công.",2024-08-01
+DG00152,SP002,KH0539,5,"Dùng rất ổn, đáng tiền.",2024-06-05
+DG00153,SP008,KH0529,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-06
+DG00154,SP016,KH0788,2,Dùng được ba hôm là hỏng.,2024-04-10
+DG00155,SP015,KH0718,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-03
+DG00156,SP011,KH0010,2,Giao chậm gần hai tuần.,2024-05-29
+DG00157,SP002,KH0707,5,"Hàng đúng mô tả, pin trâu.",2024-11-30
+DG00158,SP019,KH0005,1,Giao chậm gần hai tuần.,2024-09-12
+DG00159,SP016,KH0709,3,"Tạm ổn, chưa có gì đặc biệt.",2024-09-25
+DG00160,SP029,KH0213,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-31
+DG00161,SP001,KH0664,1,"Hàng lỗi, phải đổi trả mất công.",2024-12-08
+DG00162,SP007,KH0262,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-21
+DG00163,SP002,KH0508,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-13
+DG00164,SP023,KH0025,2,"Hàng lỗi, phải đổi trả mất công.",2024-06-24
+DG00165,SP007,KH0041,3,"Tạm ổn, chưa có gì đặc biệt.",2024-10-17
+DG00166,SP011,KH0468,5,Chất lượng tốt hơn mong đợi.,2024-07-06
+DG00167,SP028,KH0294,5,"Hàng đúng mô tả, pin trâu.",2024-03-06
+DG00168,SP009,KH0238,5,Chất lượng tốt hơn mong đợi.,2024-07-12
+DG00169,SP014,KH0701,3,Ổn nhưng đóng gói hơi sơ sài.,2024-12-15
+DG00170,SP005,KH0324,5,"Hàng đúng mô tả, pin trâu.",2024-08-23
+DG00171,SP006,KH0246,4,"Hàng đúng mô tả, pin trâu.",2024-11-15
+DG00172,SP027,KH0792,2,Giao chậm gần hai tuần.,2024-10-24
+DG00173,SP023,KH0266,2,Dùng được ba hôm là hỏng.,2024-05-16
+DG00174,SP005,KH0126,4,"Dùng rất ổn, đáng tiền.",2024-01-07
+DG00175,SP022,KH0467,5,Chất lượng tốt hơn mong đợi.,2024-01-13
+DG00176,SP014,KH0730,5,Chất lượng tốt hơn mong đợi.,2024-05-19
+DG00177,SP020,KH0686,2,Dùng được ba hôm là hỏng.,2024-11-16
+DG00178,SP022,KH0298,5,"Dùng rất ổn, đáng tiền.",2024-04-12
+DG00179,SP023,KH0778,2,Giao chậm gần hai tuần.,2024-08-25
+DG00180,SP019,KH0467,3,Ổn nhưng đóng gói hơi sơ sài.,2024-06-07
+DG00181,SP015,KH0268,4,Chất lượng tốt hơn mong đợi.,2024-08-02
+DG00182,SP036,KH0007,4,Chất lượng tốt hơn mong đợi.,2024-02-13
+DG00183,SP024,KH0704,5,"Dùng rất ổn, đáng tiền.",2024-11-26
+DG00184,SP026,KH0687,1,"Không giống hình, thất vọng.",2024-03-22
+DG00185,SP023,KH0625,3,"Bình thường, đúng tầm giá.",2024-02-14
+DG00186,SP011,KH0442,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-31
+DG00187,SP014,KH0304,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-18
+DG00188,SP027,KH0422,5,"Dùng rất ổn, đáng tiền.",2024-06-03
+DG00189,SP037,KH0268,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-21
+DG00190,SP039,KH0429,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-26
+DG00191,SP015,KH0078,2,"Không giống hình, thất vọng.",2024-05-04
+DG00192,SP039,KH0364,2,Dùng được ba hôm là hỏng.,2024-10-29
+DG00193,SP036,KH0616,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-26
+DG00194,SP030,KH0126,4,"Dùng rất ổn, đáng tiền.",2024-04-01
+DG00195,SP027,KH0062,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-23
+DG00196,SP016,KH0572,4,Chất lượng tốt hơn mong đợi.,2024-09-04
+DG00197,SP022,KH0424,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-22
+DG00198,SP009,KH0228,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-27
+DG00199,SP012,KH0043,5,"Dùng rất ổn, đáng tiền.",2024-08-18
+DG00200,SP033,KH0007,4,Chất lượng tốt hơn mong đợi.,2024-05-20
+DG00201,SP030,KH0428,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-20
+DG00202,SP031,KH0469,1,Giá cao so với chất lượng.,2024-01-13
+DG00203,SP006,KH0024,4,Chất lượng tốt hơn mong đợi.,2024-08-17
+DG00204,SP025,KH0300,4,"Dùng rất ổn, đáng tiền.",2024-12-28
+DG00205,SP013,KH0225,4,"Hàng đúng mô tả, pin trâu.",2024-11-11
+DG00206,SP036,KH0761,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-08
+DG00207,SP024,KH0229,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-07
+DG00208,SP030,KH0141,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-17
+DG00209,SP010,KH0413,4,"Hàng đúng mô tả, pin trâu.",2024-01-30
+DG00210,SP020,KH0715,2,"Hàng lỗi, phải đổi trả mất công.",2024-03-19
+DG00211,SP018,KH0587,2,"Không giống hình, thất vọng.",2024-11-04
+DG00212,SP035,KH0252,2,"Hàng lỗi, phải đổi trả mất công.",2024-09-15
+DG00213,SP004,KH0156,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-26
+DG00214,SP007,KH0318,3,"Bình thường, đúng tầm giá.",2024-10-04
+DG00215,SP033,KH0093,5,Chất lượng tốt hơn mong đợi.,2024-06-29
+DG00216,SP020,KH0178,5,Chất lượng tốt hơn mong đợi.,2024-09-29
+DG00217,SP011,KH0134,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-11
+DG00218,SP005,KH0430,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-12
+DG00219,SP020,KH0088,3,"Bình thường, đúng tầm giá.",2024-03-30
+DG00220,SP028,KH0731,2,Giá cao so với chất lượng.,2024-01-06
+DG00221,SP011,KH0336,1,Giao chậm gần hai tuần.,2024-09-16
+DG00222,SP035,KH0159,3,Ổn nhưng đóng gói hơi sơ sài.,2024-11-20
+DG00223,SP036,KH0525,2,Giao chậm gần hai tuần.,2024-02-11
+DG00224,SP023,KH0167,5,Chất lượng tốt hơn mong đợi.,2024-01-08
+DG00225,SP028,KH0258,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-10
+DG00226,SP034,KH0730,5,"Hàng đúng mô tả, pin trâu.",2024-01-27
+DG00227,SP039,KH0114,4,"Dùng rất ổn, đáng tiền.",2024-09-03
+DG00228,SP007,KH0168,3,"Bình thường, đúng tầm giá.",2024-05-09
+DG00229,SP004,KH0263,2,Giá cao so với chất lượng.,2024-04-13
+DG00230,SP040,KH0274,4,"Hàng đúng mô tả, pin trâu.",2024-08-13
+DG00231,SP008,KH0775,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-25
+DG00232,SP012,KH0706,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-19
+DG00233,SP024,KH0379,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-20
+DG00234,SP024,KH0489,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-12
+DG00235,SP005,KH0046,1,"Không giống hình, thất vọng.",2024-01-09
+DG00236,SP040,KH0426,3,"Tạm ổn, chưa có gì đặc biệt.",2024-08-14
+DG00237,SP039,KH0126,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-11
+DG00238,SP009,KH0443,2,Giao chậm gần hai tuần.,2024-04-12
+DG00239,SP034,KH0416,5,Chất lượng tốt hơn mong đợi.,2024-01-08
+DG00240,SP012,KH0426,3,Ổn nhưng đóng gói hơi sơ sài.,2024-07-24
+DG00241,SP023,KH0131,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-04
+DG00242,SP038,KH0614,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-12
+DG00243,SP033,KH0066,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-25
+DG00244,SP032,KH0568,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-05
+DG00245,SP035,KH0135,2,"Không giống hình, thất vọng.",2024-12-13
+DG00246,SP029,KH0446,4,"Dùng rất ổn, đáng tiền.",2024-11-18
+DG00247,SP008,KH0703,5,"Hàng đúng mô tả, pin trâu.",2024-01-16
+DG00248,SP040,KH0270,3,"Bình thường, đúng tầm giá.",2024-07-24
+DG00249,SP016,KH0141,3,Ổn nhưng đóng gói hơi sơ sài.,2024-11-21
+DG00250,SP036,KH0661,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-29
+DG00251,SP017,KH0376,3,Ổn nhưng đóng gói hơi sơ sài.,2024-02-24
+DG00252,SP031,KH0464,5,Chất lượng tốt hơn mong đợi.,2024-03-30
+DG00253,SP003,KH0194,4,Chất lượng tốt hơn mong đợi.,2024-10-14
+DG00254,SP032,KH0742,2,Dùng được ba hôm là hỏng.,2024-12-15
+DG00255,SP003,KH0144,1,"Hàng lỗi, phải đổi trả mất công.",2024-08-25
+DG00256,SP010,KH0420,5,"Hàng đúng mô tả, pin trâu.",2024-03-23
+DG00257,SP029,KH0604,5,Chất lượng tốt hơn mong đợi.,2024-02-05
+DG00258,SP036,KH0267,4,"Dùng rất ổn, đáng tiền.",2024-09-16
+DG00259,SP025,KH0002,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-28
+DG00260,SP032,KH0379,5,"Dùng rất ổn, đáng tiền.",2024-08-14
+DG00261,SP013,KH0086,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-12
+DG00262,SP006,KH0756,3,"Bình thường, đúng tầm giá.",2024-07-29
+DG00263,SP013,KH0763,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-29
+DG00264,SP001,KH0029,4,"Dùng rất ổn, đáng tiền.",2024-04-29
+DG00265,SP035,KH0221,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-25
+DG00266,SP006,KH0009,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-07
+DG00267,SP037,KH0770,2,Giá cao so với chất lượng.,2024-03-28
+DG00268,SP026,KH0596,5,"Hàng đúng mô tả, pin trâu.",2024-04-23
+DG00269,SP030,KH0795,5,"Hàng đúng mô tả, pin trâu.",2024-03-20
+DG00270,SP003,KH0343,4,"Dùng rất ổn, đáng tiền.",2024-11-18
+DG00271,SP034,KH0098,5,"Hàng đúng mô tả, pin trâu.",2024-08-18
+DG00272,SP023,KH0296,4,"Hàng đúng mô tả, pin trâu.",2024-11-26
+DG00273,SP015,KH0387,4,"Dùng rất ổn, đáng tiền.",2024-03-20
+DG00274,SP019,KH0031,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-23
+DG00275,SP024,KH0486,1,"Không giống hình, thất vọng.",2024-01-20
+DG00276,SP025,KH0011,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-10
+DG00277,SP014,KH0134,1,"Không giống hình, thất vọng.",2024-02-21
+DG00278,SP032,KH0238,5,Chất lượng tốt hơn mong đợi.,2024-08-03
+DG00279,SP035,KH0773,3,"Bình thường, đúng tầm giá.",2024-02-23
+DG00280,SP026,KH0667,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-03
+DG00281,SP010,KH0226,4,Chất lượng tốt hơn mong đợi.,2024-07-03
+DG00282,SP030,KH0406,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-10
+DG00283,SP015,KH0703,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-02
+DG00284,SP028,KH0507,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-21
+DG00285,SP008,KH0317,4,"Dùng rất ổn, đáng tiền.",2024-09-07
+DG00286,SP022,KH0465,1,Giá cao so với chất lượng.,2024-09-25
+DG00287,SP034,KH0358,5,Chất lượng tốt hơn mong đợi.,2024-03-12
+DG00288,SP009,KH0457,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-22
+DG00289,SP028,KH0731,3,"Bình thường, đúng tầm giá.",2024-02-17
+DG00290,SP040,KH0428,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-22
+DG00291,SP022,KH0767,4,"Dùng rất ổn, đáng tiền.",2024-07-20
+DG00292,SP033,KH0602,4,"Hàng đúng mô tả, pin trâu.",2024-10-21
+DG00293,SP014,KH0525,2,Giao chậm gần hai tuần.,2024-01-20
+DG00294,SP001,KH0704,5,Chất lượng tốt hơn mong đợi.,2024-06-26
+DG00295,SP038,KH0166,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-19
+DG00296,SP026,KH0070,2,"Hàng lỗi, phải đổi trả mất công.",2024-07-01
+DG00297,SP036,KH0673,3,Ổn nhưng đóng gói hơi sơ sài.,2024-07-25
+DG00298,SP030,KH0547,5,"Hàng đúng mô tả, pin trâu.",2024-06-15
+DG00299,SP015,KH0546,2,"Không giống hình, thất vọng.",2024-09-07
+DG00300,SP012,KH0781,5,"Dùng rất ổn, đáng tiền.",2024-12-03
+DG00301,SP004,KH0562,2,"Không giống hình, thất vọng.",2024-05-26
+DG00302,SP014,KH0445,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-14
+DG00303,SP015,KH0371,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-02
+DG00304,SP007,KH0023,2,"Không giống hình, thất vọng.",2024-01-14
+DG00305,SP013,KH0787,2,Dùng được ba hôm là hỏng.,2024-06-02
+DG00306,SP019,KH0638,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-30
+DG00307,SP039,KH0640,1,"Hàng lỗi, phải đổi trả mất công.",2024-03-13
+DG00308,SP021,KH0305,3,"Bình thường, đúng tầm giá.",2024-01-23
+DG00309,SP032,KH0676,4,"Dùng rất ổn, đáng tiền.",2024-10-19
+DG00310,SP037,KH0504,4,"Dùng rất ổn, đáng tiền.",2024-06-19
+DG00311,SP024,KH0623,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-07
+DG00312,SP030,KH0332,2,Giao chậm gần hai tuần.,2024-10-26
+DG00313,SP040,KH0367,5,"Hàng đúng mô tả, pin trâu.",2024-01-01
+DG00314,SP027,KH0134,1,"Không giống hình, thất vọng.",2024-03-09
+DG00315,SP032,KH0339,4,Chất lượng tốt hơn mong đợi.,2024-11-08
+DG00316,SP010,KH0686,4,"Hàng đúng mô tả, pin trâu.",2024-11-10
+DG00317,SP011,KH0225,5,"Dùng rất ổn, đáng tiền.",2024-12-03
+DG00318,SP022,KH0606,1,"Hàng lỗi, phải đổi trả mất công.",2024-04-19
+DG00319,SP036,KH0395,2,Giao chậm gần hai tuần.,2024-07-23
+DG00320,SP003,KH0292,3,"Tạm ổn, chưa có gì đặc biệt.",2024-09-21
+DG00321,SP040,KH0584,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-30
+DG00322,SP023,KH0192,5,"Hàng đúng mô tả, pin trâu.",2024-02-05
+DG00323,SP011,KH0233,5,Chất lượng tốt hơn mong đợi.,2024-07-02
+DG00324,SP010,KH0685,3,"Tạm ổn, chưa có gì đặc biệt.",2024-02-18
+DG00325,SP010,KH0465,2,Giao chậm gần hai tuần.,2024-10-06
+DG00326,SP029,KH0791,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-28
+DG00327,SP031,KH0645,4,"Hàng đúng mô tả, pin trâu.",2024-10-01
+DG00328,SP001,KH0421,1,"Không giống hình, thất vọng.",2024-06-18
+DG00329,SP010,KH0255,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-19
+DG00330,SP011,KH0594,4,"Dùng rất ổn, đáng tiền.",2024-03-30
+DG00331,SP036,KH0442,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-02
+DG00332,SP038,KH0220,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-22
+DG00333,SP023,KH0498,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-26
+DG00334,SP003,KH0700,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-06
+DG00335,SP029,KH0631,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-18
+DG00336,SP008,KH0108,3,"Bình thường, đúng tầm giá.",2024-06-28
+DG00337,SP009,KH0714,4,"Hàng đúng mô tả, pin trâu.",2024-06-01
+DG00338,SP029,KH0428,3,"Bình thường, đúng tầm giá.",2024-04-22
+DG00339,SP010,KH0711,1,"Hàng lỗi, phải đổi trả mất công.",2024-12-19
+DG00340,SP031,KH0255,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-08
+DG00341,SP018,KH0629,5,"Hàng đúng mô tả, pin trâu.",2024-11-24
+DG00342,SP037,KH0382,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-20
+DG00343,SP017,KH0093,5,"Hàng đúng mô tả, pin trâu.",2024-11-28
+DG00344,SP038,KH0215,3,Ổn nhưng đóng gói hơi sơ sài.,2024-07-15
+DG00345,SP040,KH0210,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-01
+DG00346,SP040,KH0183,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-05
+DG00347,SP032,KH0597,5,Chất lượng tốt hơn mong đợi.,2024-06-04
+DG00348,SP008,KH0305,3,Ổn nhưng đóng gói hơi sơ sài.,2024-08-25
+DG00349,SP034,KH0158,4,"Dùng rất ổn, đáng tiền.",2024-12-05
+DG00350,SP024,KH0716,3,"Tạm ổn, chưa có gì đặc biệt.",2024-08-20
+DG00351,SP039,KH0688,5,"Dùng rất ổn, đáng tiền.",2024-04-13
+DG00352,SP036,KH0044,1,"Hàng lỗi, phải đổi trả mất công.",2024-04-11
+DG00353,SP010,KH0103,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-31
+DG00354,SP010,KH0538,2,Giá cao so với chất lượng.,2024-04-25
+DG00355,SP025,KH0700,2,Dùng được ba hôm là hỏng.,2024-05-03
+DG00356,SP015,KH0754,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-18
+DG00357,SP018,KH0679,1,Giá cao so với chất lượng.,2024-04-18
+DG00358,SP023,KH0620,5,"Dùng rất ổn, đáng tiền.",2024-09-03
+DG00359,SP028,KH0287,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-01
+DG00360,SP023,KH0515,4,Chất lượng tốt hơn mong đợi.,2024-04-04
+DG00361,SP023,KH0005,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-04
+DG00362,SP024,KH0408,3,Ổn nhưng đóng gói hơi sơ sài.,2024-04-05
+DG00363,SP026,KH0151,1,"Không giống hình, thất vọng.",2024-08-06
+DG00364,SP006,KH0393,2,Dùng được ba hôm là hỏng.,2024-09-19
+DG00365,SP012,KH0612,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-17
+DG00366,SP036,KH0705,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-29
+DG00367,SP031,KH0285,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-20
+DG00368,SP039,KH0208,3,Ổn nhưng đóng gói hơi sơ sài.,2024-04-29
+DG00369,SP032,KH0660,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-28
+DG00370,SP027,KH0623,3,"Bình thường, đúng tầm giá.",2024-06-17
+DG00371,SP030,KH0278,4,Chất lượng tốt hơn mong đợi.,2024-11-02
+DG00372,SP037,KH0507,2,Giao chậm gần hai tuần.,2024-06-19
+DG00373,SP007,KH0211,3,"Tạm ổn, chưa có gì đặc biệt.",2024-02-20
+DG00374,SP006,KH0190,5,Chất lượng tốt hơn mong đợi.,2024-06-30
+DG00375,SP012,KH0786,2,"Hàng lỗi, phải đổi trả mất công.",2024-01-20
+DG00376,SP018,KH0398,3,Ổn nhưng đóng gói hơi sơ sài.,2024-05-31
+DG00377,SP024,KH0275,1,"Hàng lỗi, phải đổi trả mất công.",2024-11-20
+DG00378,SP007,KH0022,4,"Hàng đúng mô tả, pin trâu.",2024-11-23
+DG00379,SP037,KH0483,5,"Dùng rất ổn, đáng tiền.",2024-06-25
+DG00380,SP024,KH0777,5,"Hàng đúng mô tả, pin trâu.",2024-04-04
+DG00381,SP025,KH0640,5,"Dùng rất ổn, đáng tiền.",2024-07-24
+DG00382,SP023,KH0281,4,"Hàng đúng mô tả, pin trâu.",2024-06-11
+DG00383,SP024,KH0660,5,Chất lượng tốt hơn mong đợi.,2024-05-23
+DG00384,SP007,KH0302,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-08
+DG00385,SP020,KH0723,4,Chất lượng tốt hơn mong đợi.,2024-06-26
+DG00386,SP028,KH0488,5,"Hàng đúng mô tả, pin trâu.",2024-06-29
+DG00387,SP028,KH0637,4,"Dùng rất ổn, đáng tiền.",2024-08-24
+DG00388,SP038,KH0640,4,Chất lượng tốt hơn mong đợi.,2024-02-13
+DG00389,SP034,KH0121,5,Chất lượng tốt hơn mong đợi.,2024-01-20
+DG00390,SP009,KH0551,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-03
+DG00391,SP012,KH0457,4,Chất lượng tốt hơn mong đợi.,2024-11-20
+DG00392,SP036,KH0522,1,Giá cao so với chất lượng.,2024-06-28
+DG00393,SP026,KH0462,3,"Bình thường, đúng tầm giá.",2024-06-22
+DG00394,SP024,KH0630,1,Dùng được ba hôm là hỏng.,2024-08-07
+DG00395,SP020,KH0387,3,"Bình thường, đúng tầm giá.",2024-08-30
+DG00396,SP001,KH0057,1,Dùng được ba hôm là hỏng.,2024-09-03
+DG00397,SP030,KH0345,4,"Dùng rất ổn, đáng tiền.",2024-09-21
+DG00398,SP007,KH0121,4,"Dùng rất ổn, đáng tiền.",2024-10-20
+DG00399,SP039,KH0269,5,"Dùng rất ổn, đáng tiền.",2024-01-14
+DG00400,SP028,KH0560,4,"Hàng đúng mô tả, pin trâu.",2024-02-26
+DG00401,SP036,KH0528,1,Giao chậm gần hai tuần.,2024-05-11
+DG00402,SP016,KH0305,5,"Hàng đúng mô tả, pin trâu.",2024-07-14
+DG00403,SP006,KH0400,4,Chất lượng tốt hơn mong đợi.,2024-10-03
+DG00404,SP014,KH0631,4,"Dùng rất ổn, đáng tiền.",2024-09-14
+DG00405,SP034,KH0271,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-26
+DG00406,SP002,KH0759,4,"Dùng rất ổn, đáng tiền.",2024-04-25
+DG00407,SP010,KH0228,5,"Dùng rất ổn, đáng tiền.",2024-10-24
+DG00408,SP029,KH0530,2,Giao chậm gần hai tuần.,2024-02-05
+DG00409,SP019,KH0799,4,"Hàng đúng mô tả, pin trâu.",2024-10-22
+DG00410,SP032,KH0403,4,"Hàng đúng mô tả, pin trâu.",2024-10-16
+DG00411,SP034,KH0091,2,"Hàng lỗi, phải đổi trả mất công.",2024-11-28
+DG00412,SP007,KH0673,3,"Bình thường, đúng tầm giá.",2024-03-03
+DG00413,SP002,KH0547,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-26
+DG00414,SP013,KH0324,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-06
+DG00415,SP033,KH0441,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-05
+DG00416,SP002,KH0439,1,Dùng được ba hôm là hỏng.,2024-06-19
+DG00417,SP003,KH0279,2,"Không giống hình, thất vọng.",2024-11-14
+DG00418,SP004,KH0692,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-04
+DG00419,SP002,KH0738,4,"Hàng đúng mô tả, pin trâu.",2024-10-08
+DG00420,SP033,KH0626,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-09
+DG00421,SP037,KH0721,4,"Hàng đúng mô tả, pin trâu.",2024-05-27
+DG00422,SP023,KH0568,3,Ổn nhưng đóng gói hơi sơ sài.,2024-08-01
+DG00423,SP020,KH0237,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-12
+DG00424,SP020,KH0703,2,Dùng được ba hôm là hỏng.,2024-05-11
+DG00425,SP013,KH0765,5,"Dùng rất ổn, đáng tiền.",2024-05-30
+DG00426,SP006,KH0041,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-23
+DG00427,SP005,KH0182,1,Giá cao so với chất lượng.,2024-05-07
+DG00428,SP028,KH0181,3,"Tạm ổn, chưa có gì đặc biệt.",2024-10-12
+DG00429,SP016,KH0676,5,"Hàng đúng mô tả, pin trâu.",2024-07-14
+DG00430,SP002,KH0196,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-15
+DG00431,SP005,KH0319,3,"Bình thường, đúng tầm giá.",2024-07-31
+DG00432,SP013,KH0533,3,"Tạm ổn, chưa có gì đặc biệt.",2024-11-02
+DG00433,SP032,KH0060,4,Chất lượng tốt hơn mong đợi.,2024-02-03
+DG00434,SP026,KH0295,5,Chất lượng tốt hơn mong đợi.,2024-01-16
+DG00435,SP007,KH0131,4,"Hàng đúng mô tả, pin trâu.",2024-10-02
+DG00436,SP018,KH0403,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-20
+DG00437,SP010,KH0290,5,"Hàng đúng mô tả, pin trâu.",2024-09-12
+DG00438,SP004,KH0773,5,"Hàng đúng mô tả, pin trâu.",2024-04-04
+DG00439,SP015,KH0489,5,Chất lượng tốt hơn mong đợi.,2024-12-16
+DG00440,SP013,KH0737,5,"Dùng rất ổn, đáng tiền.",2024-08-29
+DG00441,SP038,KH0693,3,Ổn nhưng đóng gói hơi sơ sài.,2024-01-07
+DG00442,SP001,KH0511,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-16
+DG00443,SP004,KH0439,5,Chất lượng tốt hơn mong đợi.,2024-03-28
+DG00444,SP026,KH0657,5,Chất lượng tốt hơn mong đợi.,2024-05-14
+DG00445,SP031,KH0336,1,"Hàng lỗi, phải đổi trả mất công.",2024-05-15
+DG00446,SP008,KH0681,1,Dùng được ba hôm là hỏng.,2024-12-11
+DG00447,SP036,KH0175,5,Chất lượng tốt hơn mong đợi.,2024-11-19
+DG00448,SP040,KH0344,5,Chất lượng tốt hơn mong đợi.,2024-08-04
+DG00449,SP024,KH0117,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-11
+DG00450,SP025,KH0226,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-02
+DG00451,SP027,KH0032,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-25
+DG00452,SP027,KH0262,5,"Hàng đúng mô tả, pin trâu.",2024-11-18
+DG00453,SP032,KH0738,3,"Bình thường, đúng tầm giá.",2024-01-19
+DG00454,SP001,KH0494,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-22
+DG00455,SP008,KH0585,5,"Hàng đúng mô tả, pin trâu.",2024-02-19
+DG00456,SP008,KH0324,2,"Không giống hình, thất vọng.",2024-02-20
+DG00457,SP039,KH0039,4,Chất lượng tốt hơn mong đợi.,2024-11-03
+DG00458,SP021,KH0072,5,Chất lượng tốt hơn mong đợi.,2024-05-20
+DG00459,SP036,KH0239,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-30
+DG00460,SP019,KH0758,4,"Hàng đúng mô tả, pin trâu.",2024-05-11
+DG00461,SP008,KH0726,4,"Dùng rất ổn, đáng tiền.",2024-04-12
+DG00462,SP022,KH0010,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-18
+DG00463,SP034,KH0053,5,"Hàng đúng mô tả, pin trâu.",2024-10-10
+DG00464,SP006,KH0597,3,"Bình thường, đúng tầm giá.",2024-05-07
+DG00465,SP032,KH0759,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-16
+DG00466,SP019,KH0150,5,Chất lượng tốt hơn mong đợi.,2024-06-30
+DG00467,SP010,KH0169,5,Chất lượng tốt hơn mong đợi.,2024-08-20
+DG00468,SP007,KH0358,5,"Dùng rất ổn, đáng tiền.",2024-07-18
+DG00469,SP035,KH0438,5,"Dùng rất ổn, đáng tiền.",2024-09-15
+DG00470,SP018,KH0467,4,Chất lượng tốt hơn mong đợi.,2024-04-03
+DG00471,SP029,KH0481,5,Chất lượng tốt hơn mong đợi.,2024-11-13
+DG00472,SP037,KH0143,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-31
+DG00473,SP022,KH0524,5,Chất lượng tốt hơn mong đợi.,2024-12-22
+DG00474,SP008,KH0363,4,"Dùng rất ổn, đáng tiền.",2024-04-28
+DG00475,SP013,KH0611,5,Chất lượng tốt hơn mong đợi.,2024-07-02
+DG00476,SP014,KH0714,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-20
+DG00477,SP026,KH0146,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-26
+DG00478,SP025,KH0456,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-11
+DG00479,SP034,KH0399,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-02
+DG00480,SP029,KH0088,5,Chất lượng tốt hơn mong đợi.,2024-12-18
+DG00481,SP031,KH0064,4,"Hàng đúng mô tả, pin trâu.",2024-08-14
+DG00482,SP030,KH0203,5,"Dùng rất ổn, đáng tiền.",2024-10-18
+DG00483,SP034,KH0437,4,"Hàng đúng mô tả, pin trâu.",2024-12-23
+DG00484,SP020,KH0054,4,"Dùng rất ổn, đáng tiền.",2024-03-25
+DG00485,SP033,KH0135,5,Chất lượng tốt hơn mong đợi.,2024-05-15
+DG00486,SP031,KH0356,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-06
+DG00487,SP006,KH0236,5,Chất lượng tốt hơn mong đợi.,2024-02-26
+DG00488,SP001,KH0060,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-25
+DG00489,SP037,KH0404,2,Dùng được ba hôm là hỏng.,2024-12-02
+DG00490,SP032,KH0080,4,Chất lượng tốt hơn mong đợi.,2024-02-22
+DG00491,SP025,KH0644,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-04
+DG00492,SP007,KH0732,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-15
+DG00493,SP003,KH0568,5,Chất lượng tốt hơn mong đợi.,2024-07-31
+DG00494,SP026,KH0476,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-04
+DG00495,SP020,KH0070,3,Ổn nhưng đóng gói hơi sơ sài.,2024-01-12
+DG00496,SP028,KH0521,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-04
+DG00497,SP038,KH0586,1,"Hàng lỗi, phải đổi trả mất công.",2024-06-16
+DG00498,SP036,KH0109,3,Ổn nhưng đóng gói hơi sơ sài.,2024-10-26
+DG00499,SP030,KH0431,5,Chất lượng tốt hơn mong đợi.,2024-09-23
+DG00500,SP017,KH0794,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-09
+DG00501,SP035,KH0747,5,"Hàng đúng mô tả, pin trâu.",2024-12-14
+DG00502,SP019,KH0157,4,Chất lượng tốt hơn mong đợi.,2024-02-07
+DG00503,SP040,KH0161,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-01
+DG00504,SP013,KH0485,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-03
+DG00505,SP002,KH0601,4,"Dùng rất ổn, đáng tiền.",2024-05-18
+DG00506,SP022,KH0005,4,"Dùng rất ổn, đáng tiền.",2024-01-02
+DG00507,SP034,KH0601,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-30
+DG00508,SP014,KH0359,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-31
+DG00509,SP035,KH0460,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-21
+DG00510,SP009,KH0511,4,"Hàng đúng mô tả, pin trâu.",2024-01-06
+DG00511,SP037,KH0222,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-12
+DG00512,SP020,KH0682,2,Giá cao so với chất lượng.,2024-06-30
+DG00513,SP007,KH0637,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-13
+DG00514,SP008,KH0762,3,Ổn nhưng đóng gói hơi sơ sài.,2024-05-21
+DG00515,SP008,KH0501,1,"Hàng lỗi, phải đổi trả mất công.",2024-11-22
+DG00516,SP024,KH0762,2,"Không giống hình, thất vọng.",2024-04-06
+DG00517,SP016,KH0485,5,"Dùng rất ổn, đáng tiền.",2024-01-10
+DG00518,SP019,KH0376,3,"Bình thường, đúng tầm giá.",2024-11-08
+DG00519,SP030,KH0426,3,"Tạm ổn, chưa có gì đặc biệt.",2024-07-15
+DG00520,SP029,KH0289,5,"Dùng rất ổn, đáng tiền.",2024-05-21
+DG00521,SP019,KH0025,3,Ổn nhưng đóng gói hơi sơ sài.,2024-04-04
+DG00522,SP004,KH0732,1,Giao chậm gần hai tuần.,2024-05-11
+DG00523,SP007,KH0501,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-10
+DG00524,SP006,KH0093,3,Ổn nhưng đóng gói hơi sơ sài.,2024-02-18
+DG00525,SP033,KH0716,4,"Hàng đúng mô tả, pin trâu.",2024-05-13
+DG00526,SP040,KH0399,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-09
+DG00527,SP005,KH0521,3,Ổn nhưng đóng gói hơi sơ sài.,2024-10-31
+DG00528,SP029,KH0437,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-02
+DG00529,SP013,KH0050,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-09
+DG00530,SP040,KH0138,2,Dùng được ba hôm là hỏng.,2024-07-29
+DG00531,SP039,KH0715,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-05
+DG00532,SP016,KH0008,1,"Không giống hình, thất vọng.",2024-07-05
+DG00533,SP012,KH0766,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-19
+DG00534,SP039,KH0057,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-09
+DG00535,SP006,KH0117,4,"Hàng đúng mô tả, pin trâu.",2024-04-13
+DG00536,SP008,KH0599,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-29
+DG00537,SP001,KH0385,3,"Bình thường, đúng tầm giá.",2024-09-27
+DG00538,SP018,KH0073,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-15
+DG00539,SP012,KH0001,1,Giá cao so với chất lượng.,2024-07-09
+DG00540,SP020,KH0070,2,Giao chậm gần hai tuần.,2024-10-31
+DG00541,SP037,KH0513,5,"Hàng đúng mô tả, pin trâu.",2024-03-29
+DG00542,SP037,KH0503,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-01
+DG00543,SP017,KH0372,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-28
+DG00544,SP033,KH0368,3,"Tạm ổn, chưa có gì đặc biệt.",2024-08-23
+DG00545,SP039,KH0230,4,"Dùng rất ổn, đáng tiền.",2024-08-12
+DG00546,SP033,KH0129,1,"Hàng lỗi, phải đổi trả mất công.",2024-12-24
+DG00547,SP023,KH0192,5,"Dùng rất ổn, đáng tiền.",2024-11-20
+DG00548,SP014,KH0680,5,Chất lượng tốt hơn mong đợi.,2024-02-22
+DG00549,SP034,KH0049,3,"Bình thường, đúng tầm giá.",2024-09-10
+DG00550,SP003,KH0127,5,"Hàng đúng mô tả, pin trâu.",2024-08-16
+DG00551,SP002,KH0699,3,"Bình thường, đúng tầm giá.",2024-12-04
+DG00552,SP040,KH0045,4,"Dùng rất ổn, đáng tiền.",2024-12-08
+DG00553,SP004,KH0623,3,"Bình thường, đúng tầm giá.",2024-09-07
+DG00554,SP031,KH0165,5,"Dùng rất ổn, đáng tiền.",2024-01-12
+DG00555,SP030,KH0405,5,Chất lượng tốt hơn mong đợi.,2024-05-14
+DG00556,SP007,KH0677,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-04
+DG00557,SP007,KH0463,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-05
+DG00558,SP038,KH0531,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-15
+DG00559,SP031,KH0116,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-31
+DG00560,SP019,KH0446,5,"Dùng rất ổn, đáng tiền.",2024-11-18
+DG00561,SP003,KH0737,4,"Dùng rất ổn, đáng tiền.",2024-10-27
+DG00562,SP006,KH0333,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-18
+DG00563,SP006,KH0243,2,Giao chậm gần hai tuần.,2024-05-30
+DG00564,SP036,KH0399,2,"Không giống hình, thất vọng.",2024-02-05
+DG00565,SP039,KH0388,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-13
+DG00566,SP020,KH0137,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-10
+DG00567,SP021,KH0525,1,"Không giống hình, thất vọng.",2024-03-06
+DG00568,SP034,KH0206,5,"Hàng đúng mô tả, pin trâu.",2024-10-25
+DG00569,SP024,KH0746,5,"Dùng rất ổn, đáng tiền.",2024-11-10
+DG00570,SP010,KH0661,5,"Hàng đúng mô tả, pin trâu.",2024-11-25
+DG00571,SP017,KH0539,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-13
+DG00572,SP019,KH0526,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-15
+DG00573,SP013,KH0777,4,"Hàng đúng mô tả, pin trâu.",2024-04-10
+DG00574,SP023,KH0744,4,Chất lượng tốt hơn mong đợi.,2024-11-16
+DG00575,SP040,KH0311,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-08
+DG00576,SP024,KH0319,1,"Hàng lỗi, phải đổi trả mất công.",2024-11-26
+DG00577,SP015,KH0519,4,"Dùng rất ổn, đáng tiền.",2024-02-08
+DG00578,SP004,KH0163,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-14
+DG00579,SP017,KH0147,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-26
+DG00580,SP022,KH0052,3,"Bình thường, đúng tầm giá.",2024-09-08
+DG00581,SP008,KH0653,3,Ổn nhưng đóng gói hơi sơ sài.,2024-07-22
+DG00582,SP005,KH0775,3,"Bình thường, đúng tầm giá.",2024-05-17
+DG00583,SP020,KH0660,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-25
+DG00584,SP035,KH0701,5,"Hàng đúng mô tả, pin trâu.",2024-02-13
+DG00585,SP025,KH0056,1,Giao chậm gần hai tuần.,2024-12-26
+DG00586,SP007,KH0165,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-17
+DG00587,SP031,KH0523,2,"Hàng lỗi, phải đổi trả mất công.",2024-01-26
+DG00588,SP034,KH0582,1,Dùng được ba hôm là hỏng.,2024-04-05
+DG00589,SP021,KH0053,3,"Tạm ổn, chưa có gì đặc biệt.",2024-12-29
+DG00590,SP037,KH0191,1,Giá cao so với chất lượng.,2024-07-31
+DG00591,SP040,KH0387,1,Giao chậm gần hai tuần.,2024-10-22
+DG00592,SP032,KH0644,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-27
+DG00593,SP021,KH0641,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-11
+DG00594,SP025,KH0547,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-11
+DG00595,SP006,KH0093,2,Giao chậm gần hai tuần.,2024-03-26
+DG00596,SP010,KH0772,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-12
+DG00597,SP015,KH0496,5,Chất lượng tốt hơn mong đợi.,2024-12-08
+DG00598,SP018,KH0705,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-12
+DG00599,SP033,KH0131,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-22
+DG00600,SP014,KH0792,5,Chất lượng tốt hơn mong đợi.,2024-09-30
+DG00601,SP040,KH0567,4,Chất lượng tốt hơn mong đợi.,2024-12-04
+DG00602,SP010,KH0303,4,"Hàng đúng mô tả, pin trâu.",2024-01-24
+DG00603,SP012,KH0614,5,"Dùng rất ổn, đáng tiền.",2024-10-05
+DG00604,SP013,KH0079,5,Chất lượng tốt hơn mong đợi.,2024-01-16
+DG00605,SP002,KH0617,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-08
+DG00606,SP031,KH0235,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-10
+DG00607,SP026,KH0490,4,"Hàng đúng mô tả, pin trâu.",2024-07-09
+DG00608,SP019,KH0789,4,"Hàng đúng mô tả, pin trâu.",2024-04-14
+DG00609,SP001,KH0301,4,"Dùng rất ổn, đáng tiền.",2024-09-13
+DG00610,SP038,KH0173,4,"Dùng rất ổn, đáng tiền.",2024-09-03
+DG00611,SP011,KH0290,4,"Dùng rất ổn, đáng tiền.",2024-11-02
+DG00612,SP040,KH0731,1,Giao chậm gần hai tuần.,2024-02-04
+DG00613,SP005,KH0501,4,"Dùng rất ổn, đáng tiền.",2024-01-01
+DG00614,SP028,KH0660,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-16
+DG00615,SP010,KH0316,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-25
+DG00616,SP033,KH0569,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-09
+DG00617,SP013,KH0388,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-03
+DG00618,SP022,KH0509,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-05
+DG00619,SP002,KH0656,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-07
+DG00620,SP025,KH0212,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-11
+DG00621,SP013,KH0240,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-22
+DG00622,SP026,KH0288,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-29
+DG00623,SP023,KH0055,1,"Hàng lỗi, phải đổi trả mất công.",2024-12-16
+DG00624,SP024,KH0786,5,"Hàng đúng mô tả, pin trâu.",2024-01-15
+DG00625,SP017,KH0199,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-04
+DG00626,SP036,KH0087,4,Chất lượng tốt hơn mong đợi.,2024-08-21
+DG00627,SP006,KH0363,5,Chất lượng tốt hơn mong đợi.,2024-07-14
+DG00628,SP036,KH0485,5,"Dùng rất ổn, đáng tiền.",2024-04-13
+DG00629,SP031,KH0405,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-04
+DG00630,SP020,KH0406,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-09
+DG00631,SP019,KH0647,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-18
+DG00632,SP011,KH0062,4,"Dùng rất ổn, đáng tiền.",2024-06-18
+DG00633,SP037,KH0290,4,"Hàng đúng mô tả, pin trâu.",2024-02-26
+DG00634,SP034,KH0176,5,Chất lượng tốt hơn mong đợi.,2024-09-07
+DG00635,SP014,KH0128,4,"Dùng rất ổn, đáng tiền.",2024-05-26
+DG00636,SP035,KH0075,5,"Dùng rất ổn, đáng tiền.",2024-08-05
+DG00637,SP040,KH0671,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-27
+DG00638,SP008,KH0172,5,Chất lượng tốt hơn mong đợi.,2024-06-13
+DG00639,SP022,KH0347,5,"Dùng rất ổn, đáng tiền.",2024-01-21
+DG00640,SP005,KH0473,4,Chất lượng tốt hơn mong đợi.,2024-03-13
+DG00641,SP032,KH0755,1,"Không giống hình, thất vọng.",2024-07-02
+DG00642,SP014,KH0688,2,"Không giống hình, thất vọng.",2024-10-02
+DG00643,SP036,KH0450,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-07
+DG00644,SP035,KH0504,1,"Không giống hình, thất vọng.",2024-08-09
+DG00645,SP029,KH0505,4,"Hàng đúng mô tả, pin trâu.",2024-12-14
+DG00646,SP035,KH0410,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-31
+DG00647,SP032,KH0342,3,"Tạm ổn, chưa có gì đặc biệt.",2024-11-23
+DG00648,SP032,KH0473,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-06
+DG00649,SP019,KH0327,3,"Bình thường, đúng tầm giá.",2024-01-20
+DG00650,SP020,KH0041,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-16
+DG00651,SP017,KH0715,1,Giao chậm gần hai tuần.,2024-10-17
+DG00652,SP038,KH0528,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-02
+DG00653,SP011,KH0684,1,Giá cao so với chất lượng.,2024-02-08
+DG00654,SP016,KH0147,4,Chất lượng tốt hơn mong đợi.,2024-10-14
+DG00655,SP038,KH0430,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-09
+DG00656,SP037,KH0486,5,"Hàng đúng mô tả, pin trâu.",2024-05-01
+DG00657,SP003,KH0729,2,Giao chậm gần hai tuần.,2024-04-21
+DG00658,SP033,KH0675,4,"Hàng đúng mô tả, pin trâu.",2024-09-06
+DG00659,SP007,KH0664,5,"Hàng đúng mô tả, pin trâu.",2024-02-15
+DG00660,SP026,KH0174,3,"Bình thường, đúng tầm giá.",2024-06-16
+DG00661,SP013,KH0571,5,Chất lượng tốt hơn mong đợi.,2024-09-07
+DG00662,SP026,KH0370,4,Chất lượng tốt hơn mong đợi.,2024-02-18
+DG00663,SP033,KH0319,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-21
+DG00664,SP025,KH0226,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-13
+DG00665,SP007,KH0257,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-09
+DG00666,SP007,KH0544,4,"Hàng đúng mô tả, pin trâu.",2024-07-04
+DG00667,SP003,KH0519,4,"Hàng đúng mô tả, pin trâu.",2024-11-17
+DG00668,SP040,KH0472,3,"Bình thường, đúng tầm giá.",2024-03-14
+DG00669,SP007,KH0563,5,"Dùng rất ổn, đáng tiền.",2024-09-07
+DG00670,SP014,KH0208,1,Giá cao so với chất lượng.,2024-05-18
+DG00671,SP023,KH0748,3,"Bình thường, đúng tầm giá.",2024-01-29
+DG00672,SP013,KH0270,5,Chất lượng tốt hơn mong đợi.,2024-06-09
+DG00673,SP017,KH0034,5,Chất lượng tốt hơn mong đợi.,2024-12-21
+DG00674,SP024,KH0762,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-11
+DG00675,SP004,KH0293,5,"Dùng rất ổn, đáng tiền.",2024-09-07
+DG00676,SP006,KH0329,1,Dùng được ba hôm là hỏng.,2024-06-10
+DG00677,SP020,KH0444,4,"Hàng đúng mô tả, pin trâu.",2024-11-13
+DG00678,SP005,KH0800,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-20
+DG00679,SP036,KH0089,2,"Hàng lỗi, phải đổi trả mất công.",2024-05-17
+DG00680,SP016,KH0507,2,Dùng được ba hôm là hỏng.,2024-11-17
+DG00681,SP012,KH0207,4,Chất lượng tốt hơn mong đợi.,2024-09-11
+DG00682,SP015,KH0169,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-11
+DG00683,SP035,KH0443,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-07-04
+DG00684,SP016,KH0226,5,"Hàng đúng mô tả, pin trâu.",2024-07-10
+DG00685,SP026,KH0031,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-03
+DG00686,SP014,KH0267,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-23
+DG00687,SP019,KH0270,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-21
+DG00688,SP022,KH0560,4,"Hàng đúng mô tả, pin trâu.",2024-04-06
+DG00689,SP007,KH0658,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-27
+DG00690,SP008,KH0459,2,"Hàng lỗi, phải đổi trả mất công.",2024-01-03
+DG00691,SP025,KH0258,3,"Bình thường, đúng tầm giá.",2024-12-27
+DG00692,SP005,KH0569,2,Giao chậm gần hai tuần.,2024-07-08
+DG00693,SP016,KH0243,3,"Tạm ổn, chưa có gì đặc biệt.",2024-08-01
+DG00694,SP038,KH0081,4,"Dùng rất ổn, đáng tiền.",2024-02-27
+DG00695,SP037,KH0036,3,"Tạm ổn, chưa có gì đặc biệt.",2024-08-30
+DG00696,SP038,KH0771,4,Chất lượng tốt hơn mong đợi.,2024-07-21
+DG00697,SP009,KH0421,4,"Hàng đúng mô tả, pin trâu.",2024-02-17
+DG00698,SP002,KH0781,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-04
+DG00699,SP011,KH0226,5,"Dùng rất ổn, đáng tiền.",2024-10-07
+DG00700,SP034,KH0092,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-10
+DG00701,SP014,KH0634,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-22
+DG00702,SP035,KH0414,3,Ổn nhưng đóng gói hơi sơ sài.,2024-01-11
+DG00703,SP003,KH0501,3,Ổn nhưng đóng gói hơi sơ sài.,2024-06-23
+DG00704,SP018,KH0716,5,Chất lượng tốt hơn mong đợi.,2024-08-19
+DG00705,SP018,KH0780,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-23
+DG00706,SP011,KH0744,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-27
+DG00707,SP032,KH0505,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-01
+DG00708,SP024,KH0622,1,"Không giống hình, thất vọng.",2024-12-11
+DG00709,SP015,KH0553,5,Chất lượng tốt hơn mong đợi.,2024-10-13
+DG00710,SP004,KH0243,3,"Tạm ổn, chưa có gì đặc biệt.",2024-06-08
+DG00711,SP009,KH0308,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-02-16
+DG00712,SP001,KH0748,5,Chất lượng tốt hơn mong đợi.,2024-01-18
+DG00713,SP029,KH0474,1,"Không giống hình, thất vọng.",2024-03-22
+DG00714,SP002,KH0148,1,Giá cao so với chất lượng.,2024-08-23
+DG00715,SP030,KH0709,5,Chất lượng tốt hơn mong đợi.,2024-12-04
+DG00716,SP021,KH0674,4,"Hàng đúng mô tả, pin trâu.",2024-03-21
+DG00717,SP028,KH0506,3,"Bình thường, đúng tầm giá.",2024-05-21
+DG00718,SP033,KH0799,5,"Dùng rất ổn, đáng tiền.",2024-04-12
+DG00719,SP007,KH0716,3,Ổn nhưng đóng gói hơi sơ sài.,2024-09-25
+DG00720,SP027,KH0061,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-25
+DG00721,SP028,KH0392,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-20
+DG00722,SP002,KH0609,4,"Dùng rất ổn, đáng tiền.",2024-02-29
+DG00723,SP007,KH0002,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-25
+DG00724,SP034,KH0417,5,Chất lượng tốt hơn mong đợi.,2024-10-18
+DG00725,SP002,KH0444,5,Chất lượng tốt hơn mong đợi.,2024-11-17
+DG00726,SP023,KH0199,4,"Dùng rất ổn, đáng tiền.",2024-05-14
+DG00727,SP019,KH0444,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-16
+DG00728,SP018,KH0338,5,"Dùng rất ổn, đáng tiền.",2024-05-06
+DG00729,SP004,KH0109,4,"Hàng đúng mô tả, pin trâu.",2024-03-17
+DG00730,SP018,KH0288,5,"Dùng rất ổn, đáng tiền.",2024-10-02
+DG00731,SP020,KH0772,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-13
+DG00732,SP031,KH0782,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-26
+DG00733,SP025,KH0278,4,"Dùng rất ổn, đáng tiền.",2024-01-17
+DG00734,SP034,KH0487,1,"Hàng lỗi, phải đổi trả mất công.",2024-07-04
+DG00735,SP006,KH0372,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-05
+DG00736,SP030,KH0444,1,Giá cao so với chất lượng.,2024-06-14
+DG00737,SP009,KH0473,1,"Không giống hình, thất vọng.",2024-05-19
+DG00738,SP027,KH0731,5,"Hàng đúng mô tả, pin trâu.",2024-01-04
+DG00739,SP011,KH0232,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-10
+DG00740,SP038,KH0471,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-08
+DG00741,SP001,KH0439,3,"Bình thường, đúng tầm giá.",2024-06-29
+DG00742,SP036,KH0014,3,"Bình thường, đúng tầm giá.",2024-11-05
+DG00743,SP033,KH0581,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-06
+DG00744,SP012,KH0315,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-01
+DG00745,SP002,KH0549,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-19
+DG00746,SP033,KH0482,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-09
+DG00747,SP004,KH0073,1,Giá cao so với chất lượng.,2024-09-22
+DG00748,SP022,KH0257,3,"Bình thường, đúng tầm giá.",2024-03-09
+DG00749,SP022,KH0219,3,"Tạm ổn, chưa có gì đặc biệt.",2024-03-21
+DG00750,SP008,KH0577,2,Dùng được ba hôm là hỏng.,2024-07-08
+DG00751,SP014,KH0133,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-22
+DG00752,SP036,KH0203,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-14
+DG00753,SP015,KH0185,5,"Dùng rất ổn, đáng tiền.",2024-10-25
+DG00754,SP032,KH0269,5,"Dùng rất ổn, đáng tiền.",2024-09-17
+DG00755,SP010,KH0763,5,"Hàng đúng mô tả, pin trâu.",2024-12-05
+DG00756,SP040,KH0208,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-26
+DG00757,SP001,KH0149,4,Chất lượng tốt hơn mong đợi.,2024-01-18
+DG00758,SP037,KH0790,2,"Hàng lỗi, phải đổi trả mất công.",2024-04-07
+DG00759,SP012,KH0388,1,"Không giống hình, thất vọng.",2024-05-28
+DG00760,SP017,KH0653,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-26
+DG00761,SP010,KH0555,5,"Hàng đúng mô tả, pin trâu.",2024-09-21
+DG00762,SP034,KH0324,1,Dùng được ba hôm là hỏng.,2024-08-22
+DG00763,SP037,KH0688,3,Ổn nhưng đóng gói hơi sơ sài.,2024-12-19
+DG00764,SP039,KH0735,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-12
+DG00765,SP027,KH0618,5,"Hàng đúng mô tả, pin trâu.",2024-07-27
+DG00766,SP006,KH0454,5,"Hàng đúng mô tả, pin trâu.",2024-04-04
+DG00767,SP023,KH0783,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-07
+DG00768,SP034,KH0563,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-20
+DG00769,SP011,KH0094,2,Dùng được ba hôm là hỏng.,2024-01-17
+DG00770,SP028,KH0504,5,"Hàng đúng mô tả, pin trâu.",2024-01-17
+DG00771,SP021,KH0061,4,"Dùng rất ổn, đáng tiền.",2024-06-10
+DG00772,SP040,KH0076,3,"Bình thường, đúng tầm giá.",2024-08-30
+DG00773,SP038,KH0412,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-11-07
+DG00774,SP035,KH0157,4,Chất lượng tốt hơn mong đợi.,2024-08-02
+DG00775,SP029,KH0401,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-28
+DG00776,SP020,KH0325,3,Ổn nhưng đóng gói hơi sơ sài.,2024-03-13
+DG00777,SP023,KH0100,3,Ổn nhưng đóng gói hơi sơ sài.,2024-11-25
+DG00778,SP020,KH0396,1,"Không giống hình, thất vọng.",2024-05-24
+DG00779,SP036,KH0577,5,"Hàng đúng mô tả, pin trâu.",2024-02-15
+DG00780,SP007,KH0064,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-21
+DG00781,SP025,KH0598,5,Chất lượng tốt hơn mong đợi.,2024-09-11
+DG00782,SP035,KH0702,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-12
+DG00783,SP010,KH0523,3,"Tạm ổn, chưa có gì đặc biệt.",2024-04-01
+DG00784,SP034,KH0044,2,"Hàng lỗi, phải đổi trả mất công.",2024-07-04
+DG00785,SP022,KH0211,5,"Hàng đúng mô tả, pin trâu.",2024-11-10
+DG00786,SP004,KH0681,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-06-25
+DG00787,SP028,KH0754,3,"Tạm ổn, chưa có gì đặc biệt.",2024-09-02
+DG00788,SP029,KH0746,5,"Hàng đúng mô tả, pin trâu.",2024-11-16
+DG00789,SP022,KH0763,5,"Dùng rất ổn, đáng tiền.",2024-11-10
+DG00790,SP033,KH0347,3,Ổn nhưng đóng gói hơi sơ sài.,2024-01-28
+DG00791,SP021,KH0323,4,"Dùng rất ổn, đáng tiền.",2024-12-08
+DG00792,SP037,KH0797,2,"Không giống hình, thất vọng.",2024-08-01
+DG00793,SP005,KH0123,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-05
+DG00794,SP031,KH0529,1,"Hàng lỗi, phải đổi trả mất công.",2024-04-10
+DG00795,SP032,KH0685,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-02
+DG00796,SP013,KH0471,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-08
+DG00797,SP026,KH0362,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-04
+DG00798,SP021,KH0304,1,Dùng được ba hôm là hỏng.,2024-09-17
+DG00799,SP013,KH0636,5,"Hàng đúng mô tả, pin trâu.",2024-05-14
+DG00800,SP009,KH0260,4,"Hàng đúng mô tả, pin trâu.",2024-10-21
+DG00801,SP001,KH0128,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-02-19
+DG00802,SP038,KH0143,5,Chất lượng tốt hơn mong đợi.,2024-07-24
+DG00803,SP007,KH0727,1,"Hàng lỗi, phải đổi trả mất công.",2024-02-17
+DG00804,SP021,KH0217,2,"Không giống hình, thất vọng.",2024-09-23
+DG00805,SP034,KH0628,5,"Hàng đúng mô tả, pin trâu.",2024-07-31
+DG00806,SP014,KH0725,5,Chất lượng tốt hơn mong đợi.,2024-09-08
+DG00807,SP011,KH0216,4,"Dùng rất ổn, đáng tiền.",2024-09-29
+DG00808,SP010,KH0723,5,"Hàng đúng mô tả, pin trâu.",2024-12-01
+DG00809,SP011,KH0588,4,Chất lượng tốt hơn mong đợi.,2024-05-30
+DG00810,SP003,KH0589,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-27
+DG00811,SP021,KH0661,5,"Dùng rất ổn, đáng tiền.",2024-12-23
+DG00812,SP020,KH0225,5,"Hàng đúng mô tả, pin trâu.",2024-12-19
+DG00813,SP021,KH0608,5,"Dùng rất ổn, đáng tiền.",2024-10-15
+DG00814,SP032,KH0003,2,Giao chậm gần hai tuần.,2024-11-15
+DG00815,SP016,KH0018,4,"Dùng rất ổn, đáng tiền.",2024-03-22
+DG00816,SP035,KH0703,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-25
+DG00817,SP031,KH0258,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-11
+DG00818,SP002,KH0735,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-18
+DG00819,SP033,KH0733,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-12
+DG00820,SP016,KH0312,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-08-03
+DG00821,SP021,KH0755,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-06-08
+DG00822,SP030,KH0670,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-08
+DG00823,SP002,KH0680,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-23
+DG00824,SP010,KH0229,1,Giá cao so với chất lượng.,2024-09-15
+DG00825,SP034,KH0450,4,"Hàng đúng mô tả, pin trâu.",2024-12-17
+DG00826,SP038,KH0400,3,"Tạm ổn, chưa có gì đặc biệt.",2024-07-28
+DG00827,SP001,KH0227,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-04-19
+DG00828,SP008,KH0021,3,"Tạm ổn, chưa có gì đặc biệt.",2024-12-15
+DG00829,SP023,KH0473,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-26
+DG00830,SP010,KH0476,5,Chất lượng tốt hơn mong đợi.,2024-02-03
+DG00831,SP013,KH0360,4,Chất lượng tốt hơn mong đợi.,2024-03-10
+DG00832,SP021,KH0142,2,Giao chậm gần hai tuần.,2024-03-23
+DG00833,SP040,KH0273,5,"Dùng rất ổn, đáng tiền.",2024-02-02
+DG00834,SP001,KH0005,5,"Dùng rất ổn, đáng tiền.",2024-07-17
+DG00835,SP009,KH0067,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-10-23
+DG00836,SP002,KH0705,4,Chất lượng tốt hơn mong đợi.,2024-06-25
+DG00837,SP035,KH0520,4,Chất lượng tốt hơn mong đợi.,2024-09-24
+DG00838,SP018,KH0587,2,Giao chậm gần hai tuần.,2024-10-16
+DG00839,SP011,KH0536,5,"Dùng rất ổn, đáng tiền.",2024-11-26
+DG00840,SP037,KH0354,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-06
+DG00841,SP021,KH0585,5,"Dùng rất ổn, đáng tiền.",2024-09-05
+DG00842,SP030,KH0328,2,Dùng được ba hôm là hỏng.,2024-10-25
+DG00843,SP002,KH0075,2,Giao chậm gần hai tuần.,2024-07-11
+DG00844,SP029,KH0722,5,"Dùng rất ổn, đáng tiền.",2024-08-22
+DG00845,SP012,KH0496,3,"Tạm ổn, chưa có gì đặc biệt.",2024-05-02
+DG00846,SP021,KH0354,1,Dùng được ba hôm là hỏng.,2024-07-10
+DG00847,SP027,KH0437,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-03-10
+DG00848,SP005,KH0482,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-09
+DG00849,SP027,KH0261,1,Giao chậm gần hai tuần.,2024-08-08
+DG00850,SP024,KH0686,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-12-08
+DG00851,SP002,KH0333,4,Chất lượng tốt hơn mong đợi.,2024-07-30
+DG00852,SP018,KH0152,4,"Hàng đúng mô tả, pin trâu.",2024-12-03
+DG00853,SP006,KH0640,5,Chất lượng tốt hơn mong đợi.,2024-07-22
+DG00854,SP018,KH0413,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-09
+DG00855,SP030,KH0745,3,"Bình thường, đúng tầm giá.",2024-08-26
+DG00856,SP028,KH0373,3,"Bình thường, đúng tầm giá.",2024-06-28
+DG00857,SP027,KH0172,4,"Hàng đúng mô tả, pin trâu.",2024-12-12
+DG00858,SP040,KH0574,3,"Bình thường, đúng tầm giá.",2024-01-16
+DG00859,SP040,KH0494,4,Chất lượng tốt hơn mong đợi.,2024-09-09
+DG00860,SP003,KH0015,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-12-16
+DG00861,SP034,KH0748,2,"Không giống hình, thất vọng.",2024-11-18
+DG00862,SP023,KH0212,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-20
+DG00863,SP020,KH0591,4,"Hàng đúng mô tả, pin trâu.",2024-07-25
+DG00864,SP006,KH0368,3,Ổn nhưng đóng gói hơi sơ sài.,2024-08-06
+DG00865,SP037,KH0002,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-03-04
+DG00866,SP014,KH0755,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-18
+DG00867,SP031,KH0738,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-05-11
+DG00868,SP036,KH0331,3,"Tạm ổn, chưa có gì đặc biệt.",2024-09-02
+DG00869,SP022,KH0484,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-08-10
+DG00870,SP026,KH0462,4,"Hàng đúng mô tả, pin trâu.",2024-07-28
+DG00871,SP015,KH0361,2,Dùng được ba hôm là hỏng.,2024-04-29
+DG00872,SP030,KH0232,3,"Bình thường, đúng tầm giá.",2024-01-29
+DG00873,SP028,KH0020,5,Chất lượng tốt hơn mong đợi.,2024-11-26
+DG00874,SP022,KH0040,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-02
+DG00875,SP003,KH0560,5,"Hàng đúng mô tả, pin trâu.",2024-10-01
+DG00876,SP031,KH0251,5,"Hàng đúng mô tả, pin trâu.",2024-08-06
+DG00877,SP026,KH0405,4,Chất lượng tốt hơn mong đợi.,2024-05-20
+DG00878,SP039,KH0089,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-11-01
+DG00879,SP004,KH0489,3,"Bình thường, đúng tầm giá.",2024-05-21
+DG00880,SP025,KH0270,3,"Tạm ổn, chưa có gì đặc biệt.",2024-09-13
+DG00881,SP014,KH0477,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-10-19
+DG00882,SP040,KH0630,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-05-16
+DG00883,SP008,KH0570,1,Giao chậm gần hai tuần.,2024-06-11
+DG00884,SP035,KH0763,3,"Bình thường, đúng tầm giá.",2024-05-15
+DG00885,SP008,KH0738,5,"Hàng đúng mô tả, pin trâu.",2024-11-03
+DG00886,SP039,KH0598,5,"Dùng rất ổn, đáng tiền.",2024-03-30
+DG00887,SP012,KH0387,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-09-23
+DG00888,SP007,KH0395,4,Chất lượng tốt hơn mong đợi.,2024-01-09
+DG00889,SP007,KH0739,5,"Dùng rất ổn, đáng tiền.",2024-06-24
+DG00890,SP025,KH0414,5,"Hàng đúng mô tả, pin trâu.",2024-08-30
+DG00891,SP017,KH0697,5,"Dùng rất ổn, đáng tiền.",2024-02-11
+DG00892,SP009,KH0696,4,"Dùng rất ổn, đáng tiền.",2024-09-05
+DG00893,SP009,KH0684,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-07-05
+DG00894,SP002,KH0378,5,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-09-05
+DG00895,SP024,KH0485,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-22
+DG00896,SP037,KH0429,3,"Tạm ổn, chưa có gì đặc biệt.",2024-01-16
+DG00897,SP011,KH0655,5,"Giao hàng nhanh, đóng gói cẩn thận.",2024-01-31
+DG00898,SP038,KH0181,4,"Shop tư vấn nhiệt tình, sẽ mua lại.",2024-01-09
+DG00899,SP032,KH0614,5,"Dùng rất ổn, đáng tiền.",2024-02-14
+DG00900,SP040,KH0489,4,"Giao hàng nhanh, đóng gói cẩn thận.",2024-04-17

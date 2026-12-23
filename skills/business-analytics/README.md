@@ -1,6 +1,6 @@
 # business-analytics
 
-Skill phân tích kinh doanh trọn vòng **SOAR**: xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo. Skill dựa trên giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định* (Nguyễn Ngọc Bình Phương, bản V5) và học liệu đi kèm. Dùng chung cho **Claude Code, Codex và Antigravity**.
+Skill phân tích kinh doanh trọn vòng **SOAR**: xác định câu hỏi → thu thập dữ liệu → phân tích → báo cáo. Skill dựa trên giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định* (Nguyễn Ngọc Bình Phương) và học liệu đi kèm. Dùng chung cho **Claude Code, Codex và Antigravity**.
 
 Skill dẫn tác tử:
 - biến một nỗi lo mơ hồ của quản lý thành câu hỏi quyết định và bảng sáu cột;
@@ -47,7 +47,7 @@ business-analytics/
 powershell -ExecutionPolicy Bypass -File .\install.ps1
 ```
 
-Chạy trong thư mục `business-analytics`. Lệnh này chép `SKILL.md` và `references/` (không chép `demo/`) vào các thư mục sau:
+Chạy trong thư mục `skills/business-analytics` của kho. Lệnh này chép `SKILL.md` và `references/` (không chép `demo/`) vào các thư mục sau:
 
 | Công cụ | Cấp người dùng | Cấp dự án (`-Project <thư mục>`) |
 |---|---|---|
@@ -66,14 +66,6 @@ mkdir -p ~/.claude/skills/business-analytics && cp -R SKILL.md references ~/.cla
 Trên Claude.ai (web/desktop): nén thư mục (bỏ `demo/`) thành `.zip` rồi tải lên ở Settings → Capabilities → Skills.
 
 Nếu đã cài bản cũ tên `phan-tich-bao-cao-soar`, xóa thư mục đó trong các vị trí trên để tránh hai skill trùng việc.
-
-## Thay đổi ở bản 3.0.0
-
-Cập nhật theo bản V5 của giáo trình:
-- dự đoán là ước lượng điều chưa biết, không chỉ điều sẽ xảy ra; thêm bảng câu dễ xếp nhầm và phiếu thiết kế câu hỏi 11 dòng;
-- cách đọc giá trị p, cỡ mẫu, khoảng tin cậy và khoảng dự đoán, phần trăm và điểm phần trăm, Tết khi so cùng kỳ, 34 tỉnh thành từ 01/7/2025;
-- "chênh lệch kép" đổi tên thành "sai biệt-trong-sai biệt"; thêm phép kiểm xu hướng song song theo từng kỳ và phép thử giả dược;
-- sửa ví dụ sai số (lỗi thanh toán iOS, công ty điện máy) và mốc thời gian trong ví dụ Sáu Phố.
 
 ## Demo
 

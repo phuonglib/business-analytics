@@ -4,7 +4,7 @@ description: Trợ lý phân tích kinh doanh trọn vòng SOAR (xác định c�
 metadata:
   version: "3.0.0"
   author: Nguyễn Ngọc Bình Phương
-  sources: "Giáo trình Phân tích kinh doanh (bản V5, Chương 1–11) và học liệu đi kèm (câu lệnh mẫu, dự án Sáu Phố); tham khảo skill dashboard-builder (ECC) và data-storytelling (wshobson/agents)"
+  sources: "Giáo trình Phân tích kinh doanh (Chương 1–11) và học liệu đi kèm (câu lệnh mẫu, dự án Sáu Phố); tham khảo skill dashboard-builder (ECC) và data-storytelling (wshobson/agents)"
 ---
 
 # Business Analytics: từ câu hỏi đến quyết định theo SOAR
