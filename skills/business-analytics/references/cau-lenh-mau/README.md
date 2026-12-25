@@ -1,6 +1,6 @@
 # Câu lệnh mẫu theo bước SOAR
 
-Các câu lệnh trong thư mục này lấy từ học liệu đi kèm giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định*. Tên tệp được đặt lại theo bước SOAR. Nội dung giữ nguyên theo bản V5, nên vẫn còn các tham chiếu tới tệp của dự án Sáu Phố (sheet `MoTa`, `02-chan-doan.py`…). Các tham chiếu ấy chỉ là ví dụ.
+Các câu lệnh trong thư mục này lấy từ học liệu đi kèm giáo trình *Phân tích kinh doanh — Từ dữ liệu đến quyết định*. Tên tệp được đặt lại theo bước SOAR. Nội dung giữ nguyên theo học liệu, nên vẫn còn các tham chiếu tới tệp của dự án Sáu Phố (sheet `MoTa`, `02-chan-doan.py`…). Các tham chiếu ấy chỉ là ví dụ.
 
 Mỗi tệp có cùng bố cục: **Dùng ở**, **Mục đích**, **Câu lệnh** (chỗ điền trong `[ ]`), **Kết quả kỳ vọng**, **Lưu ý kiểm chứng**.
 
