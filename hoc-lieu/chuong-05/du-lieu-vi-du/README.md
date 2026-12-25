@@ -6,9 +6,9 @@ Tệp `Du-lieu-vi-du-Chuong-5.xlsx` chứa số liệu của các hình và bả
 
 | Trang tính | Hình/Bảng | Chú thích trong sách | Gợi ý dùng |
 |---|---|---|---|
-| `H4 Dao sau BI` | Hình 4 | Bốn lần đào sâu trên một bảng điều khiển BI: từ con số tổng tới một nguyên nhân khả dĩ, phân tích chẩn đoán diễn ra bên trong công cụ. | Đi từ ô (1) đến ô (4): mỗi bước chọn nhánh lệch nhiều nhất rồi đào tiếp. |
-| `H6 Khuyen mai` | Hình 6 | Cùng một bảng tính, ba loại mô hình: (a) hai công thức chi phí và điểm hòa vốn; (b) dự đoán của mô hình hồi quy so với doanh số thực tế 16 tuần, dải màu đánh dấu khối bốn tuần của từng mức giá; (c) doanh thu theo giá và giá tối ưu. | Ô (b) của hình. Chạy hồi quy doanh số theo giá, phiếu giảm giá và quảng cáo (Data Analysis > Regression) để tìm lại các hệ số; xem vì sao hệ số giá dương. |
-| `H7 Hai mo hinh cau` | Hình 7 | Hai mô hình cầu cùng đi qua điểm giá 100 USD, cầu 19.000 nhưng dự báo khác nhau ở mọi mức giá khác. | Hai công thức cùng đi qua điểm giá 100, cầu 19.000; so dự báo cầu ở giá 80 và 90. |
+| `H4 Dao sau BI` | Hình 5.4 | Bốn lần đào sâu trên một bảng điều khiển BI: từ con số tổng tới một nguyên nhân khả dĩ, phân tích chẩn đoán diễn ra bên trong công cụ. | Đi từ ô (1) đến ô (4): mỗi bước chọn nhánh lệch nhiều nhất rồi đào tiếp. |
+| `H6 Khuyen mai` | Hình 5.6 | Cùng một bảng tính, ba loại mô hình: (a) hai công thức chi phí và điểm hòa vốn; (b) dự đoán của mô hình hồi quy so với doanh số thực tế 16 tuần, dải màu đánh dấu khối bốn tuần của từng mức giá; (c) doanh thu theo giá và giá tối ưu. | Ô (b) của hình. Chạy hồi quy doanh số theo giá, phiếu giảm giá và quảng cáo (Data Analysis > Regression) để tìm lại các hệ số; xem vì sao hệ số giá dương. |
+| `H7 Hai mo hinh cau` | Hình 5.7 | Hai mô hình cầu cùng đi qua điểm giá 100 USD, cầu 19.000 nhưng dự báo khác nhau ở mọi mức giá khác. | Hai công thức cùng đi qua điểm giá 100, cầu 19.000; so dự báo cầu ở giá 80 và 90. |
 
 ## Vẽ lại hình
 

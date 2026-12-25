@@ -6,5 +6,5 @@ Tệp `Du-lieu-vi-du-Chuong-3.xlsx` chứa số liệu của các hình và bả
 
 | Trang tính | Hình/Bảng | Chú thích trong sách | Gợi ý dùng |
 |---|---|---|---|
-| `B8 Bo hoc` | Bảng 8 | Dự đoán sinh viên bỏ học: độ chính xác của bốn mô hình trước và sau khi cân bằng dữ liệu (%) | Tính mức giảm độ chính xác chung và mức tăng độ chính xác nhóm bỏ học của từng mô hình khi cân bằng dữ liệu. |
-| `B9 Doi dia gioi` | Bảng 9 | Doanh thu TP. Hồ Chí Minh trước và sau khi đổi địa giới, tỷ đồng (ví dụ giả định) | So mức tăng ở dòng đọc thẳng từ báo cáo với dòng đã quy về địa giới mới. Thử đổi doanh thu Bình Dương (cũ) xem mức tăng ảo lớn lên ra sao. |
+| `B8 Bo hoc` | Bảng 3.8 | Dự đoán sinh viên bỏ học: độ chính xác của bốn mô hình trước và sau khi cân bằng dữ liệu (%) | Tính mức giảm độ chính xác chung và mức tăng độ chính xác nhóm bỏ học của từng mô hình khi cân bằng dữ liệu. |
+| `B9 Doi dia gioi` | Bảng 3.9 | Doanh thu TP. Hồ Chí Minh trước và sau khi đổi địa giới, tỷ đồng (ví dụ giả định) | So mức tăng ở dòng đọc thẳng từ báo cáo với dòng đã quy về địa giới mới. Thử đổi doanh thu Bình Dương (cũ) xem mức tăng ảo lớn lên ra sao. |

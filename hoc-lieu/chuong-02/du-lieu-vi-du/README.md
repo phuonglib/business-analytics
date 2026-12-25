@@ -6,9 +6,9 @@ Tệp `Du-lieu-vi-du-Chuong-2.xlsx` chứa số liệu của các hình và bả
 
 | Trang tính | Hình/Bảng | Chú thích trong sách | Gợi ý dùng |
 |---|---|---|---|
-| `H8 Walmart` | Hình 8 | Giá trị của 100 USD đầu tư ngày 1/2/2017 vào cổ phiếu Walmart và vào hai chỉ số, cổ tức tái đầu tư. | Vẽ ba đường; thử đổi mốc so sánh (chỉ số bán lẻ hay S&P 500 chung) và xem kết luận “Walmart có theo kịp không” đổi ra sao. |
-| `B5 DuPont Alphabet` | Bảng 5 | Phân rã DuPont của Alphabet, 2012–2020: ROE = biên lợi nhuận × vòng quay tài sản × đòn bẩy tài chính | Bốn cột đầu là số liệu báo cáo tài chính; các cột sau là công thức. Kiểm tra cột tích ba thừa số bằng cột ROE trực tiếp, rồi tìm năm ROE rơi và thừa số gây ra. |
-| `B14 Husqvarna` | Bảng 14 | Phân tích độ nhạy của Husqvarna: tác động lên lợi nhuận hoạt động (triệu krona Thụy Điển) | Với một kịch bản (ví dụ krona giảm 10% so với EUR và giá thép tăng 10%), cộng các tác động để ước lượng thay đổi lợi nhuận hoạt động. |
+| `H8 Walmart` | Hình 2.8 | Giá trị của 100 USD đầu tư ngày 1/2/2017 vào cổ phiếu Walmart và vào hai chỉ số, cổ tức tái đầu tư. | Vẽ ba đường; thử đổi mốc so sánh (chỉ số bán lẻ hay S&P 500 chung) và xem kết luận “Walmart có theo kịp không” đổi ra sao. |
+| `B5 DuPont Alphabet` | Bảng 2.5 | Phân rã DuPont của Alphabet, 2012–2020: ROE = biên lợi nhuận × vòng quay tài sản × đòn bẩy tài chính | Bốn cột đầu là số liệu báo cáo tài chính; các cột sau là công thức. Kiểm tra cột tích ba thừa số bằng cột ROE trực tiếp, rồi tìm năm ROE rơi và thừa số gây ra. |
+| `B14 Husqvarna` | Bảng 2.14 | Phân tích độ nhạy của Husqvarna: tác động lên lợi nhuận hoạt động (triệu krona Thụy Điển) | Với một kịch bản (ví dụ krona giảm 10% so với EUR và giá thép tăng 10%), cộng các tác động để ước lượng thay đổi lợi nhuận hoạt động. |
 
 ## Vẽ lại hình
 

@@ -1,6 +1,6 @@
 # Bảng điều khiển (dashboard)
 
-Nguồn: Giáo trình Phân tích kinh doanh, Chương 6 (Bảng 1, 3) và Chương 10 (Bảng 3); khung "câu hỏi của người vận hành" phỏng theo skill dashboard-builder (ECC).
+Nguồn: Giáo trình Phân tích kinh doanh, Chương 6 (Bảng 6.1, 6.3) và Chương 10 (Bảng 10.3); khung "câu hỏi của người vận hành" phỏng theo skill dashboard-builder (ECC).
 
 Bảng điều khiển là **hình thức trình bày**, không phải loại hình phân tích. Nó thường chứa kết quả mô tả nên mang mọi giới hạn kết luận của mô tả. Vì được nhìn mỗi sáng, những giới hạn ấy dễ bị quên nhất.
 
